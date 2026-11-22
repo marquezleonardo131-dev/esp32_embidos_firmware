@@ -26,17 +26,67 @@
 #define GPIO_CONFIG_2026_H
 
 // REGISTROS
-#define GPIO_OUT            (*((volatile uint32_t*)(0x3FF44004)))
-#define GPIO_W1TS           (*((volatile uint32_t*)(0x3FF44008)))
-#define GPIO_W1TC           (*((volatile uint32_t*)(0x3FF4400C)))
-#define GPIO_ENABLE_W1TS    (*((volatile uint32_t*)(0x3FF44024)))
-#define GPIO_ENABLE_W1TC    (*((volatile uint32_t*)(0x3FF44028)))
-#define IOMUX_GPIO18        (*((volatile uint32_t*)(0x3FF49070)))
-#define IOMUX_GPIO19        (*((volatile uint32_t*)(0x3FF49074)))
-#define GPIO_IN             (*((volatile uint32_t*)(0x3FF4403C)))
-#define HWREG32(ADDR)       (*((volatile uint32_t *)(ADDR)))
-#define IOMUX_REG(NUM)      HWREG32(IOMUX_ADDR[NUM])
-// MASCARAS DE BITS
+
+/* ========================= REGISTROS GPIO (banco 1: pines 0-31) =========================
+ * Cada puntero es CONSTANTE (la direccion no cambia) y apunta a un registro VOLATIL
+ * (el hardware puede cambiarlo solo, el compilador no debe optimizar los accesos).*/
+static volatile uint32_t * const ptr_gpio_out         = (uint32_t *)0x3FF44004UL; 
+static volatile uint32_t * const ptr_gpio_w1ts        = (uint32_t *)0x3FF44008UL;
+static volatile uint32_t * const ptr_gpio_w1tc        = (uint32_t *)0x3FF4400CUL;
+static volatile uint32_t * const ptr_gpio_enable_w1ts = (uint32_t *)0x3FF44024UL;
+static volatile uint32_t * const ptr_gpio_enable_w1tc = (uint32_t *)0x3FF44028UL;
+static volatile uint32_t * const ptr_gpio_in          = (uint32_t *)0x3FF4403CUL;
+
+
+/* ========================= TABLA IO_MUX: un puntero por pin =========================
+ * Los pines que no existen (20, 24, 28-31) quedan en NULL, asi que la tabla tambien sirve
+ * para validar:  (pin < 40) && (p_iomux[pin] != NULL)
+ * Uso:   *p_iomux[18] |= FUN_IE;
+ * ==================================================================================== */
+static volatile uint32_t * const p_iomux[40] =
+{
+    [0]  = (volatile uint32_t *)0x3FF49044UL,
+    [1]  = (volatile uint32_t *)0x3FF49088UL,
+    [2]  = (volatile uint32_t *)0x3FF49040UL,
+    [3]  = (volatile uint32_t *)0x3FF49084UL,
+    [4]  = (volatile uint32_t *)0x3FF49048UL,
+    [5]  = (volatile uint32_t *)0x3FF4906CUL,
+    [6]  = (volatile uint32_t *)0x3FF49060UL,
+    [7]  = (volatile uint32_t *)0x3FF49064UL,
+    [8]  = (volatile uint32_t *)0x3FF49068UL,
+    [9]  = (volatile uint32_t *)0x3FF49054UL,
+    [10] = (volatile uint32_t *)0x3FF49058UL,
+    [11] = (volatile uint32_t *)0x3FF4905CUL,
+    [12] = (volatile uint32_t *)0x3FF49034UL,
+    [13] = (volatile uint32_t *)0x3FF49038UL,
+    [14] = (volatile uint32_t *)0x3FF49030UL,
+    [15] = (volatile uint32_t *)0x3FF4903CUL,
+    [16] = (volatile uint32_t *)0x3FF4904CUL,
+    [17] = (volatile uint32_t *)0x3FF49050UL,
+    [18] = (volatile uint32_t *)0x3FF49070UL,
+    [19] = (volatile uint32_t *)0x3FF49074UL,
+
+    [21] = (volatile uint32_t *)0x3FF4907CUL,
+    [22] = (volatile uint32_t *)0x3FF49080UL,
+    [23] = (volatile uint32_t *)0x3FF4908CUL,
+
+    [25] = (volatile uint32_t *)0x3FF49024UL,
+    [26] = (volatile uint32_t *)0x3FF49028UL,
+    [27] = (volatile uint32_t *)0x3FF4902CUL,
+
+    [32] = (volatile uint32_t *)0x3FF4901CUL,
+    [33] = (volatile uint32_t *)0x3FF49020UL,
+    [34] = (volatile uint32_t *)0x3FF49014UL,
+    [35] = (volatile uint32_t *)0x3FF49018UL,
+    [36] = (volatile uint32_t *)0x3FF49004UL,
+    [37] = (volatile uint32_t *)0x3FF49008UL,
+    [38] = (volatile uint32_t *)0x3FF4900CUL,
+    [39] = (volatile uint32_t *)0x3FF49010UL
+};
+
+/* Compatibilidad: IOMUX_REG(n) sigue funcionando igual que antes, ahora via puntero */
+#define IOMUX_REG(NUM)      (*p_iomux[(NUM)])
+
 #define FUN_WPD  (1UL<<7)
 #define FUN_WPU  (1UL<<8)
 #define FUN_IE   (1UL<<9)
