@@ -33,6 +33,7 @@ esp_err_t gpio_output(uint8_t num){
 	*ptr_gpio_enable_w1ts = (_BIT(num));
 	return ESP_OK;
 }
+//FUNCION: valid_pin(uint8_t num) num: habiliatacion de la entrada del pin de la placa de desarollo
 esp_err_t gpio_entrada(uint8_t num, pull_type_e_t pull_type){
 	const char* tag = "gpio_entrada";
 	if(valid_pin(num) != ESP_OK){
@@ -49,16 +50,15 @@ esp_err_t gpio_entrada(uint8_t num, pull_type_e_t pull_type){
 	return ESP_OK;
 }
 
+//FUNCION: Escritura del pin correspondiente
 esp_err_t gpio_write(uint8_t num, bool state){
-	if(state){
-		*ptr_gpio_enable_w1ts |= (_BIT(num));
-		}else{
-			*ptr_gpio_enable_w1tc |= (_BIT(num));} 	
+	if(state){	*ptr_gpio_enable_w1ts |= (_BIT(num));
+	}else{		*ptr_gpio_enable_w1tc |= (_BIT(num));} 	
 	return ESP_OK;
 }
 
-bool gpio_ready(uint8_t num ){
+//FUNCION: lectura del pin correspondiente
+esp_err_t gpio_ready(uint8_t num ){
 	if( ((*ptr_gpio_in)>>num) & 0x01 ) return true;
  	return false;
 }
-
