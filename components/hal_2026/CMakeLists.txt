@@ -1,8 +1,12 @@
-# Componente HAL GPIO
-# Dependencia del driver GPIO personalizado.
-
 idf_component_register(
-    SRCS "hal_gpio.c"
-    INCLUDE_DIRS "include"
-    REQUIRES gpio_2026
+    SRCS
+        "hal_gpio.c"
+        "hal_timer.c"
+
+    INCLUDE_DIRS
+        "include"
+
+    REQUIRES
+        gpio_2026
+        timer_2026
 )
