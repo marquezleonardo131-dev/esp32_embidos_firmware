@@ -171,7 +171,7 @@ esp_err_t bsp_gpio_write(
  * @param num Numero del GPIO.
  * @return Nivel logico del pin.
  */
-bool bsp_gpio_ready(uint8_t num);
+esp_err_t bsp_gpio_read(uint8_t num, bool *state);
 
 /************************************************************
                    INTERFAZ DE DISPOSITIVOS

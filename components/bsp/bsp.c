@@ -103,9 +103,9 @@ esp_err_t bsp_gpio_write(
     return gpio->write(num, state);
 }
 
-bool bsp_gpio_ready(uint8_t num) {
-
-    return gpio->ready(num);
+esp_err_t bsp_gpio_read(uint8_t num, bool *state)
+{
+    return gpio->read(num, state);
 }
 
 /************************************************************
@@ -159,7 +159,17 @@ bool bsp_boton_read(
         return false;
     }
 
-    bool nivel = gpio->ready(boton->pin);
+    bool nivel = false;
+
+    esp_err_t error = gpio->read(
+        boton->pin,
+        &nivel
+    );
+
+    if (error != ESP_OK) {
+
+        return false;
+    }
 
     boton->state_old = boton->state;
 
@@ -188,7 +198,10 @@ bool bsp_boton_pressed(
         return false;
     }
 
-    bsp_boton_read(boton);
+    if (!bsp_boton_read(boton)) {
+
+        return false;
+    }
 
     return (
         boton->state &&
@@ -270,9 +283,21 @@ esp_err_t bsp_init_entradas(void) {
             return error;
         }
 
-        bsp_boton_read(boton);
+        bool nivel = false;
 
-        boton->state_old = boton->state;
+error = gpio->read(
+    boton->pin,
+    &nivel
+);
+
+if (error != ESP_OK) {
+
+    return error;
+}
+
+boton->state = boton->inv_logic ? !nivel : nivel;
+
+boton->state_old = boton->state;
     }
 
     return ESP_OK;

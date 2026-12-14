@@ -25,6 +25,6 @@ const hal_gpio_t HAL_GPIO = {
     .salida  = gpio_salida,
     .entrada = gpio_entrada,
     .write   = gpio_write,
-    .ready   = gpio_ready
+    .read   = gpio_read
 
 };

@@ -55,11 +55,16 @@ typedef struct {
     );
 
     /**
-     * @brief Lee el nivel logico de un GPIO.
-     * @param num Numero del GPIO.
-     * @return true para nivel alto, false para nivel bajo.
-     */
-    bool (*ready)(uint8_t num);
+ * @brief Lee el estado logico de un GPIO.
+ *
+ * @param[in] num Numero del GPIO.
+ * @param[out] state Puntero donde se almacena
+ *                   el estado logico del GPIO.
+ *
+ * @retval ESP_OK Lectura exitosa.
+ * @retval ESP_ERR_INVALID_ARG Parametro invalido.
+ */
+esp_err_t (*read)(uint8_t num, bool *state);
 
 } hal_gpio_t;
 
