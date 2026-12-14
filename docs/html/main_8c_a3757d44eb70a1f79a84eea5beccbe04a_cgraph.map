@@ -1,0 +1,10 @@
+<map id="led_rgb_color" name="led_rgb_color">
+<area shape="rect" id="Node000001" title="Selecciona un color utilizando el BSP GPIO." alt="" coords="5,29,104,56"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="28,29,24,21,27,11,38,5,55,3,73,5,83,14,78,14,71,10,54,8,39,10,31,14,29,20,34,29"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html#af59b19337808268bdf7c5d47c85af3be" title="Establece el color del LED RGB." alt="" coords="152,29,254,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,40,139,42,134,43,104,45"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="177,28,172,21,176,11,186,5,203,3,221,5,232,15,226,14,219,10,203,8,188,10,180,14,178,20,182,30"/>
+<area shape="rect" id="Node000003" href="$bsp_8c.html#a0d30e16435ca070421f437d8f3dacc81" title="Controla un LED mediante un puntero." alt="" coords="302,29,403,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="254,40,289,43,284,43,254,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="327,28,322,21,325,11,336,5,353,3,371,5,382,15,377,13,369,10,353,8,337,10,329,14,327,20,331,30"/>
+</map>

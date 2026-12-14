@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Referencia del archivo components/hal_2026/hal_timer.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('hal__timer_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo hal_timer.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementacion de la HAL Timer para ESP32.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en hal_timer.c:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="hal__timer_8c__incl.svg" width="374" height="278"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="hal__timer_8c_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a4e3d25e075f1d61647d84d5a7a6e99db" id="r_a4e3d25e075f1d61647d84d5a7a6e99db"><td class="memItemLeft">const <a class="el" href="structhal__timer__t.html">hal_timer_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4e3d25e075f1d61647d84d5a7a6e99db">HAL_TIMER</a></td></tr>
+<tr class="memdesc:a4e3d25e075f1d61647d84d5a7a6e99db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tabla de funciones de la HAL Timer.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Implementacion de la HAL Timer para ESP32. </p>
+<p>Establece la relacion entre la interfaz de abstraccion HAL y las funciones del driver timer_2026 mediante punteros.</p>
+<dl class="section version"><dt>Versión</dt><dd>1.0</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>Procesador: ESP32. </dd>
+<dd>
+Tarjeta de desarrollo: PANTHER48. </dd>
+<dd>
+Entorno: ESP-IDF v5.3.1.</dd></dl>
+<dl class="section see"><dt>Ver también</dt><dd><a class="el" href="hal__timer_8h.html" title="Capa de abstraccion de hardware para el Timer.">hal_timer.h</a> </dd>
+<dd>
+<a class="el" href="timer__2026_8h.html" title="Interfaz publica del driver Timer para ESP32.">timer_2026.h</a> </dd></dl>
+
+<p class="definition">Definición en el archivo <a class="el" href="hal__timer_8c_source.html">hal_timer.c</a>.</p>
+</div><a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="a4e3d25e075f1d61647d84d5a7a6e99db" name="a4e3d25e075f1d61647d84d5a7a6e99db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e3d25e075f1d61647d84d5a7a6e99db">&#9670;&#160;</a></span>HAL_TIMER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structhal__timer__t.html">hal_timer_t</a> HAL_TIMER</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                            = {</div>
+<div class="line"> </div>
+<div class="line">    .init         = <a class="code hl_function" href="group__timer__functions.html#gac6020b2e848578ef76510d6a48851899">timer_init</a>,</div>
+<div class="line"> </div>
+<div class="line">    .start        = <a class="code hl_function" href="group__timer__functions.html#ga0fcdb3ad9428b5ac7130154f7387cc5b">timer_start</a>,</div>
+<div class="line"> </div>
+<div class="line">    .stop         = <a class="code hl_function" href="group__timer__functions.html#ga052c969afc29646ff1b99724bbf2c3f4">timer_stop</a>,</div>
+<div class="line"> </div>
+<div class="line">    .reset        = <a class="code hl_function" href="group__timer__functions.html#ga6e38a1b66d02468ec15fe5ef7aa51b41">timer_reset</a>,</div>
+<div class="line"> </div>
+<div class="line">    .read         = <a class="code hl_function" href="group__timer__functions.html#ga8829f0ee64f37b4e13058bf4d3c1ccba">timer_read</a>,</div>
+<div class="line"> </div>
+<div class="line">    .set_alarm    = <a class="code hl_function" href="group__timer__functions.html#ga6018d16a6b7e70fe633b546dec9b9a57">timer_set_alarm</a>,</div>
+<div class="line"> </div>
+<div class="line">    .alarm_status = <a class="code hl_function" href="group__timer__functions.html#gac01c59b0e5e4fabd02e018fe2647647f">timer_alarm_status</a>,</div>
+<div class="line"> </div>
+<div class="line">    .clear_alarm  = <a class="code hl_function" href="group__timer__functions.html#gac7ab3301044f26ee177fd9ccf7e5b4cf">timer_clear_alarm</a></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="agroup__timer__functions_html_ga052c969afc29646ff1b99724bbf2c3f4"><div class="ttname"><a href="group__timer__functions.html#ga052c969afc29646ff1b99724bbf2c3f4">timer_stop</a></div><div class="ttdeci">esp_err_t timer_stop(timer_num_e_t num)</div><div class="ttdoc">Detiene el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00174">timer_2026.c:174</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_ga0fcdb3ad9428b5ac7130154f7387cc5b"><div class="ttname"><a href="group__timer__functions.html#ga0fcdb3ad9428b5ac7130154f7387cc5b">timer_start</a></div><div class="ttdeci">esp_err_t timer_start(timer_num_e_t num)</div><div class="ttdoc">Inicia el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00156">timer_2026.c:156</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_ga6018d16a6b7e70fe633b546dec9b9a57"><div class="ttname"><a href="group__timer__functions.html#ga6018d16a6b7e70fe633b546dec9b9a57">timer_set_alarm</a></div><div class="ttdeci">esp_err_t timer_set_alarm(timer_num_e_t num, uint64_t value)</div><div class="ttdoc">Configura y habilita una alarma.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00274">timer_2026.c:274</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_ga6e38a1b66d02468ec15fe5ef7aa51b41"><div class="ttname"><a href="group__timer__functions.html#ga6e38a1b66d02468ec15fe5ef7aa51b41">timer_reset</a></div><div class="ttdeci">esp_err_t timer_reset(timer_num_e_t num)</div><div class="ttdoc">Reinicia el valor del contador a cero.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00194">timer_2026.c:194</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_ga8829f0ee64f37b4e13058bf4d3c1ccba"><div class="ttname"><a href="group__timer__functions.html#ga8829f0ee64f37b4e13058bf4d3c1ccba">timer_read</a></div><div class="ttdeci">esp_err_t timer_read(timer_num_e_t num, uint64_t *value)</div><div class="ttdoc">Obtiene el valor actual del contador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00226">timer_2026.c:226</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_gac01c59b0e5e4fabd02e018fe2647647f"><div class="ttname"><a href="group__timer__functions.html#gac01c59b0e5e4fabd02e018fe2647647f">timer_alarm_status</a></div><div class="ttdeci">esp_err_t timer_alarm_status(timer_num_e_t num, bool *state)</div><div class="ttdoc">Consulta el estado de la alarma.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00324">timer_2026.c:324</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_gac6020b2e848578ef76510d6a48851899"><div class="ttname"><a href="group__timer__functions.html#gac6020b2e848578ef76510d6a48851899">timer_init</a></div><div class="ttdeci">esp_err_t timer_init(timer_num_e_t num, uint32_t divider, timer_direction_e_t direction, timer_reload_e_t reload)</div><div class="ttdoc">Inicializa y configura el temporizador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00068">timer_2026.c:68</a></div></div>
+<div class="ttc" id="agroup__timer__functions_html_gac7ab3301044f26ee177fd9ccf7e5b4cf"><div class="ttname"><a href="group__timer__functions.html#gac7ab3301044f26ee177fd9ccf7e5b4cf">timer_clear_alarm</a></div><div class="ttdeci">esp_err_t timer_clear_alarm(timer_num_e_t num)</div><div class="ttdoc">Limpia el evento pendiente y rearma la alarma.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8c_source.html#l00357">timer_2026.c:357</a></div></div>
+</div><!-- fragment -->
+<p>Tabla de funciones de la HAL Timer. </p>
+<p>Instancia publica de la HAL Timer.</p>
+<p>Asocia cada miembro de la estructura <a class="el" href="structhal__timer__t.html" title="Interfaz de abstraccion del Timer.">hal_timer_t</a> con su correspondiente funcion del driver timer_2026.</p>
+<p>Tabla de funciones de la HAL Timer.</p>
+<p>Contiene los punteros a las funciones implementadas en el driver timer_2026. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8c_source.html#l00028">28</a> del archivo <a class="el" href="hal__timer_8c_source.html">hal_timer.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_2a07f5e59a57fee9a62d26416ff49667.html">hal_2026</a></li><li class="navelem"><a href="hal__timer_8c.html">hal_timer.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['read_0',['read',['../structhal__gpio__t.html#a5934f379a90a215ea3c396ce54fb2290',1,'hal_gpio_t::read'],['../structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e',1,'hal_timer_t::read']]],
+  ['readme_2emd_1',['README.md',['../_r_e_a_d_m_e_8md.html',1,'']]],
+  ['registros_20de_20interrupcion_2',['Registros de interrupcion',['../group__timer__interrupt__registers.html',1,'']]],
+  ['registros_20del_20timer_200_3',['Registros del Timer 0',['../group__timer0__registers.html',1,'']]],
+  ['registros_20del_20timer_201_4',['Registros del Timer 1',['../group__timer1__registers.html',1,'']]],
+  ['registros_20gpio_20banco_200_5',['Registros GPIO banco 0',['../group__gpio__bank0__registers.html',1,'']]],
+  ['registros_20gpio_20banco_201_6',['Registros GPIO banco 1',['../group__gpio__bank1__registers.html',1,'']]],
+  ['registros_20io_5fmux_7',['Registros IO_MUX',['../group__gpio__iomux.html',1,'']]],
+  ['reload_8',['reload',['../structbsp__timer__config__t.html#a3b603e109555535e49db883d78838034',1,'bsp_timer_config_t']]],
+  ['repositorio_9',['Estructura del repositorio',['../index.html#autotoc_md4',1,'']]],
+  ['reset_10',['reset',['../structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a',1,'hal_timer_t']]],
+  ['resolution_11',['resolution',['../structpwm__t.html#abddaeb9b744a6260617ff37206a21a3a',1,'pwm_t']]],
+  ['rgb_5famarillo_12',['RGB_AMARILLO',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6ae68f7b999ec94a1e63a3c755e38eb8b4',1,'bsp.h']]],
+  ['rgb_5fapagado_13',['RGB_APAGADO',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6a84859983008924f0529e310f6bf310a4',1,'bsp.h']]],
+  ['rgb_5fazul_14',['RGB_AZUL',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6adcbb97182cbbbb7a2cec062a7a180e5b',1,'bsp.h']]],
+  ['rgb_5fblanco_15',['RGB_BLANCO',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6a03659eb9fa2130a90d4514fd057067b8',1,'bsp.h']]],
+  ['rgb_5fcian_16',['RGB_CIAN',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6ada3a58b41009764ea0c8e361d8b3f908',1,'bsp.h']]],
+  ['rgb_5fmagenta_17',['RGB_MAGENTA',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6ad66295e61ac50915c212fd803f4b21d5',1,'bsp.h']]],
+  ['rgb_5frojo_18',['RGB_ROJO',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6a7c0b315f1f1d3b42f48fb27ac19d3093',1,'bsp.h']]],
+  ['rgb_5fverde_19',['RGB_VERDE',['../bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6ad49e01b601a9db095727809383836631',1,'bsp.h']]],
+  ['running_20',['RUNNING',['../main_8c.html#a54760ab652c4b61c5d1da3f94a16d822a1061be6c3fb88d32829cba6f6b2be304',1,'main.c']]],
+  ['running_21',['running',['../main_8c.html#a0286bc64c9d9e45f0af322fc41921751',1,'main.c']]]
+];

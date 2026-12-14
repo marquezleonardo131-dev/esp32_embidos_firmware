@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Archivo de código fuente components/hal_2026/hal_gpio.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('hal__gpio_8c_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">hal_gpio.c</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="hal__gpio_8c.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="hal__gpio_8h.html">hal_gpio.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="hal__gpio_8c.html#a59d2fceab3ec134ee2afa679a393dbdc">   23</a></span><span class="keyword">const</span> <a class="code hl_struct" href="structhal__gpio__t.html">hal_gpio_t</a> <a class="code hl_variable" href="hal__gpio_8c.html#a59d2fceab3ec134ee2afa679a393dbdc">HAL_GPIO</a> = {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    .salida  = <a class="code hl_function" href="group__gpio__functions.html#ga6962e847a91d069a2be7f29aa9cf4ba8">gpio_salida</a>,</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    .entrada = <a class="code hl_function" href="group__gpio__functions.html#ga488ba8cac786a62ba0e186d7ef124c8b">gpio_entrada</a>,</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    .write   = <a class="code hl_function" href="group__gpio__functions.html#ga7edbe29f497e0490a91cb1b60b634916">gpio_write</a>,</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    .read   = <a class="code hl_function" href="group__gpio__functions.html#gaa6404884e3e6cf9990f2fad5f6133bdc">gpio_read</a></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>};</div>
+</div>
+<div class="ttc" id="agroup__gpio__functions_html_ga488ba8cac786a62ba0e186d7ef124c8b"><div class="ttname"><a href="group__gpio__functions.html#ga488ba8cac786a62ba0e186d7ef124c8b">gpio_entrada</a></div><div class="ttdeci">esp_err_t gpio_entrada(uint8_t num, pull_type_e_t pull_type)</div><div class="ttdef"><b>Definición</b> <a href="gpio__2026_8c_source.html#l00135">gpio_2026.c:135</a></div></div>
+<div class="ttc" id="agroup__gpio__functions_html_ga6962e847a91d069a2be7f29aa9cf4ba8"><div class="ttname"><a href="group__gpio__functions.html#ga6962e847a91d069a2be7f29aa9cf4ba8">gpio_salida</a></div><div class="ttdeci">esp_err_t gpio_salida(uint8_t num)</div><div class="ttdef"><b>Definición</b> <a href="gpio__2026_8c_source.html#l00069">gpio_2026.c:69</a></div></div>
+<div class="ttc" id="agroup__gpio__functions_html_ga7edbe29f497e0490a91cb1b60b634916"><div class="ttname"><a href="group__gpio__functions.html#ga7edbe29f497e0490a91cb1b60b634916">gpio_write</a></div><div class="ttdeci">esp_err_t gpio_write(uint8_t num, bool state)</div><div class="ttdef"><b>Definición</b> <a href="gpio__2026_8c_source.html#l00211">gpio_2026.c:211</a></div></div>
+<div class="ttc" id="agroup__gpio__functions_html_gaa6404884e3e6cf9990f2fad5f6133bdc"><div class="ttname"><a href="group__gpio__functions.html#gaa6404884e3e6cf9990f2fad5f6133bdc">gpio_read</a></div><div class="ttdeci">esp_err_t gpio_read(uint8_t num, bool *state)</div><div class="ttdef"><b>Definición</b> <a href="gpio__2026_8c_source.html#l00256">gpio_2026.c:256</a></div></div>
+<div class="ttc" id="ahal__gpio_8c_html_a59d2fceab3ec134ee2afa679a393dbdc"><div class="ttname"><a href="hal__gpio_8c.html#a59d2fceab3ec134ee2afa679a393dbdc">HAL_GPIO</a></div><div class="ttdeci">const hal_gpio_t HAL_GPIO</div><div class="ttdoc">Tabla de funciones del hardware GPIO.</div><div class="ttdef"><b>Definición</b> <a href="#l00023">hal_gpio.c:23</a></div></div>
+<div class="ttc" id="ahal__gpio_8h_html"><div class="ttname"><a href="hal__gpio_8h.html">hal_gpio.h</a></div><div class="ttdoc">Capa de abstraccion del hardware GPIO.</div></div>
+<div class="ttc" id="astructhal__gpio__t_html"><div class="ttname"><a href="structhal__gpio__t.html">hal_gpio_t</a></div><div class="ttdoc">Interfaz de abstraccion GPIO.</div><div class="ttdef"><b>Definición</b> <a href="hal__gpio_8h_source.html#l00026">hal_gpio.h:26</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_2a07f5e59a57fee9a62d26416ff49667.html">hal_2026</a></li><li class="navelem"><a href="hal__gpio_8c.html">hal_gpio.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

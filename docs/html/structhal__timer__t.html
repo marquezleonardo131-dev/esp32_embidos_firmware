@@ -1,0 +1,392 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Referencia de la estructura hal_timer_t</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structhal__timer__t.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia de la estructura hal_timer_t</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interfaz de abstraccion del Timer.  
+ <a href="#details">Más...</a></p>
+
+<p><code>#include &lt;<a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Campos de datos</h2></td></tr>
+<tr class="memitem:a19d802579b5e0aa6a55347ce6b877e31" id="r_a19d802579b5e0aa6a55347ce6b877e31"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a19d802579b5e0aa6a55347ce6b877e31">init</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint32_t divider, <a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> direction, <a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> reload)</td></tr>
+<tr class="memdesc:a19d802579b5e0aa6a55347ce6b877e31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa y configura un temporizador.  <br /></td></tr>
+<tr class="memitem:affa0ae24e12f0c6741a2b248f42a821c" id="r_affa0ae24e12f0c6741a2b248f42a821c"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#affa0ae24e12f0c6741a2b248f42a821c">start</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:affa0ae24e12f0c6741a2b248f42a821c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:a32ed3b0bbcef6c849f085e1a9921010b" id="r_a32ed3b0bbcef6c849f085e1a9921010b"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a32ed3b0bbcef6c849f085e1a9921010b">stop</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:a32ed3b0bbcef6c849f085e1a9921010b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detiene el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:abf90017920e7e9576b2a354034f41d5a" id="r_abf90017920e7e9576b2a354034f41d5a"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#abf90017920e7e9576b2a354034f41d5a">reset</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:abf90017920e7e9576b2a354034f41d5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinicia el contador a cero.  <br /></td></tr>
+<tr class="memitem:a9583242e3400e555af5386e9eb502f9e" id="r_a9583242e3400e555af5386e9eb502f9e"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a9583242e3400e555af5386e9eb502f9e">read</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t *value)</td></tr>
+<tr class="memdesc:a9583242e3400e555af5386e9eb502f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee el valor actual del contador.  <br /></td></tr>
+<tr class="memitem:a093dfdbf534a4b943aa9c53b62d197ae" id="r_a093dfdbf534a4b943aa9c53b62d197ae"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a093dfdbf534a4b943aa9c53b62d197ae">set_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t value)</td></tr>
+<tr class="memdesc:a093dfdbf534a4b943aa9c53b62d197ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura y habilita una alarma.  <br /></td></tr>
+<tr class="memitem:a162cb704707f7e327edaab8b2c0a27f0" id="r_a162cb704707f7e327edaab8b2c0a27f0"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a162cb704707f7e327edaab8b2c0a27f0">alarm_status</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, bool *state)</td></tr>
+<tr class="memdesc:a162cb704707f7e327edaab8b2c0a27f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta el estado de una alarma.  <br /></td></tr>
+<tr class="memitem:a25b3b7bf4d5a7ea209825d6a314ad76b" id="r_a25b3b7bf4d5a7ea209825d6a314ad76b"><td class="memItemLeft">esp_err_t(*)&#160;</td><td class="memItemRight"><a class="el" href="#a25b3b7bf4d5a7ea209825d6a314ad76b">clear_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:a25b3b7bf4d5a7ea209825d6a314ad76b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limpia y rearma una alarma.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Interfaz de abstraccion del Timer. </p>
+<p>Cada miembro almacena la direccion de una funcion implementada en el driver Timer.</p>
+<dl class="section note"><dt>Nota</dt><dd>El acceso directo a registros de memoria se realiza dentro del driver timer_2026. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00036">36</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentación de campos</h2>
+<a id="a162cb704707f7e327edaab8b2c0a27f0" name="a162cb704707f7e327edaab8b2c0a27f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a162cb704707f7e327edaab8b2c0a27f0">&#9670;&#160;</a></span>alarm_status</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::alarm_status(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, bool *state)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta el estado de una alarma. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">state</td><td>Estado de la alarma.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF.</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>La consulta se realiza mediante polling. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00122">122</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00142">bsp_timer_alarm_status()</a>.</p>
+
+</div>
+</div>
+<a id="a25b3b7bf4d5a7ea209825d6a314ad76b" name="a25b3b7bf4d5a7ea209825d6a314ad76b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25b3b7bf4d5a7ea209825d6a314ad76b">&#9670;&#160;</a></span>clear_alarm</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::clear_alarm(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Limpia y rearma una alarma. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00133">133</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00154">bsp_timer_clear_alarm()</a>.</p>
+
+</div>
+</div>
+<a id="a19d802579b5e0aa6a55347ce6b877e31" name="a19d802579b5e0aa6a55347ce6b877e31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19d802579b5e0aa6a55347ce6b877e31">&#9670;&#160;</a></span>init</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::init(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint32_t divider, <a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> direction, <a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> reload)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa y configura un temporizador. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">divider</td><td>Divisor de frecuencia. </td></tr>
+    <tr><td class="paramname">direction</td><td>Direccion de conteo. </td></tr>
+    <tr><td class="paramname">reload</td><td>Modo de recarga.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00048">48</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00051">bsp_timer_init()</a>.</p>
+
+</div>
+</div>
+<a id="a9583242e3400e555af5386e9eb502f9e" name="a9583242e3400e555af5386e9eb502f9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9583242e3400e555af5386e9eb502f9e">&#9670;&#160;</a></span>read</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::read(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t *value)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lee el valor actual del contador. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">value</td><td>Puntero donde se almacena el valor del contador.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00094">94</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00118">bsp_timer_read()</a>.</p>
+
+</div>
+</div>
+<a id="abf90017920e7e9576b2a354034f41d5a" name="abf90017920e7e9576b2a354034f41d5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf90017920e7e9576b2a354034f41d5a">&#9670;&#160;</a></span>reset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::reset(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reinicia el contador a cero. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00081">81</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00051">bsp_timer_init()</a> y <a class="el" href="bsp__timer_8c_source.html#l00109">bsp_timer_reset()</a>.</p>
+
+</div>
+</div>
+<a id="a093dfdbf534a4b943aa9c53b62d197ae" name="a093dfdbf534a4b943aa9c53b62d197ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a093dfdbf534a4b943aa9c53b62d197ae">&#9670;&#160;</a></span>set_alarm</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::set_alarm(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t value)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Configura y habilita una alarma. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">value</td><td>Valor de alarma en ticks.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00107">107</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00051">bsp_timer_init()</a> y <a class="el" href="bsp__timer_8c_source.html#l00130">bsp_timer_set_alarm()</a>.</p>
+
+</div>
+</div>
+<a id="affa0ae24e12f0c6741a2b248f42a821c" name="affa0ae24e12f0c6741a2b248f42a821c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affa0ae24e12f0c6741a2b248f42a821c">&#9670;&#160;</a></span>start</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::start(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicia el contador del temporizador. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00061">61</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00091">bsp_timer_start()</a>.</p>
+
+</div>
+</div>
+<a id="a32ed3b0bbcef6c849f085e1a9921010b" name="a32ed3b0bbcef6c849f085e1a9921010b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32ed3b0bbcef6c849f085e1a9921010b">&#9670;&#160;</a></span>stop</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t(*) hal_timer_t::stop(<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Detiene el contador del temporizador. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Codigo de error ESP-IDF. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="hal__timer_8h_source.html#l00071">71</a> del archivo <a class="el" href="hal__timer_8h_source.html">hal_timer.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp__timer_8c_source.html#l00100">bsp_timer_stop()</a>.</p>
+
+</div>
+</div>
+<hr/>La documentación de esta estructura está generada del siguiente archivo:<ul>
+<li>components/hal_2026/include/<a class="el" href="hal__timer_8h_source.html">hal_timer.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="structhal__timer__t.html">hal_timer_t</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

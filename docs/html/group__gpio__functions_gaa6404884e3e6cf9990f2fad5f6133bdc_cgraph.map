@@ -1,0 +1,7 @@
+<map id="gpio_read" name="gpio_read">
+<area shape="rect" id="Node000001" title="Lee el estado logico de un GPIO." alt="" coords="5,29,83,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="21,29,18,21,20,11,29,5,44,3,60,5,69,14,64,14,57,10,44,8,31,10,25,14,23,20,27,29"/>
+<area shape="rect" id="Node000002" href="$group__gpio__private.html#ga2970abf7850e446424d0f097f80e1951" title="Verifica si el GPIO seleccionado es valido." alt="" coords="131,29,210,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="83,40,118,42,112,43,83,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="148,28,144,21,147,11,156,5,170,3,186,5,195,15,190,14,184,10,170,8,158,10,151,14,149,20,153,30"/>
+</map>

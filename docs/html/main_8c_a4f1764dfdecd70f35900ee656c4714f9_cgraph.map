@@ -1,0 +1,13 @@
+<map id="todas_las_variables_a_reiniciadas" name="todas_las_variables_a_reiniciadas">
+<area shape="rect" id="Node000001" title="Reinicia los contadores y apaga el LED RGB." alt="" coords="5,29,142,72"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="41,28,40,19,45,11,57,5,74,3,92,5,104,13,98,14,90,10,73,8,58,10,49,14,45,20,47,29"/>
+<area shape="rect" id="Node000002" href="$main_8c.html#a3757d44eb70a1f79a84eea5beccbe04a" title="Selecciona un color utilizando el BSP GPIO." alt="" coords="190,37,288,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,48,177,50,172,51,142,53"/>
+<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="213,36,208,29,212,19,222,13,239,11,257,13,268,23,262,22,255,18,239,16,224,18,216,22,214,28,218,38"/>
+<area shape="rect" id="Node000003" href="$bsp_8c.html#af59b19337808268bdf7c5d47c85af3be" title="Establece el color del LED RGB." alt="" coords="336,37,438,64"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,48,323,51,318,51,288,53"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="361,36,357,29,360,19,370,13,387,11,405,13,416,23,411,21,403,18,387,16,372,18,364,22,362,28,366,38"/>
+<area shape="rect" id="Node000004" href="$bsp_8c.html#a0d30e16435ca070421f437d8f3dacc81" title="Controla un LED mediante un puntero." alt="" coords="486,37,588,64"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="439,48,474,51,468,51,439,53"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="511,36,506,29,509,19,520,13,537,11,555,13,566,23,561,21,553,18,537,16,522,18,514,22,512,28,516,38"/>
+</map>

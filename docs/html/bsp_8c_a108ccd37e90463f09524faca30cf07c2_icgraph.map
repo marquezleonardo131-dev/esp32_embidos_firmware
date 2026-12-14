@@ -1,0 +1,16 @@
+<map id="bsp_boton_read" name="bsp_boton_read">
+<area shape="rect" id="Node000001" title="Lee el estado logico de un boton." alt="" coords="428,67,542,93"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="513,51,504,48,485,45,467,47,458,52,456,57,460,67,455,65,450,58,454,48,466,42,485,40,506,43,518,52"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html#aaaed6e6efc46ac69b4b70091d2dc4944" title="Detecta una nueva pulsacion del boton." alt="" coords="246,29,380,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="410,64,378,59,378,54,416,64"/>
+<area shape="rect" id="Node000003" href="$main_8c.html#a64dc7d2d359e36773f205e64bbcafa5b" title="Detecta pulsaciones cortas y largas con antirrebote." alt="" coords="258,104,368,131"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="416,95,369,108,368,103,411,96"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="337,14,329,10,313,8,298,10,290,14,288,20,292,30,287,28,283,21,286,11,296,5,313,3,331,5,342,14"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="337,88,329,85,313,83,298,85,290,89,288,95,292,105,287,102,283,95,286,86,296,80,313,77,331,80,342,89"/>
+<area shape="rect" id="Node000004" href="$main_8c.html#a6ef0387bd645347b1a61efc620315993" title="Ejecuta continuamente la aplicacion." alt="" coords="131,104,198,131"/>
+<area shape="poly" id="edge6_Node000003_Node000004" title=" " alt="" coords="240,117,199,120,198,115,245,117"/>
+<area shape="poly" id="edge9_Node000004_Node000004" title=" " alt="" coords="183,88,177,85,164,83,152,85,146,89,144,95,148,105,143,102,139,95,142,86,150,80,164,77,179,80,188,89"/>
+<area shape="rect" id="Node000005" href="$main_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70" title="Inicializa los recursos y ejecuta la aplicacion." alt="" coords="5,104,83,131"/>
+<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="112,118,83,120,83,115,118,117"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="63,89,57,85,44,83,32,85,26,89,24,95,28,103,22,104,19,95,21,86,30,80,44,77,59,80,68,89"/>
+</map>

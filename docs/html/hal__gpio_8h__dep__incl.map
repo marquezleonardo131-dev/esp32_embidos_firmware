@@ -1,0 +1,12 @@
+<map id="components/hal_2026/include/hal_gpio.h" name="components/hal_2026/include/hal_gpio.h">
+<area shape="rect" id="Node000001" title="Capa de abstraccion del hardware GPIO." alt="" coords="126,5,275,48"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html" title="Implementacion del BSP para la tarjeta PANTHER48." alt="" coords="5,187,159,213"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,59,128,76,110,97,98,120,91,145,85,187,80,185,86,143,93,118,105,95,124,73,150,55"/>
+<area shape="rect" id="Node000003" href="$bsp_8h.html" title="Board Support Package para la tarjeta PANTHER48." alt="" coords="120,96,282,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,61,203,97,198,95,199,66"/>
+<area shape="rect" id="Node000005" href="$hal__gpio_8c.html" title="Implementacion de la interfaz HAL GPIO." alt="" coords="306,96,455,139"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="257,53,341,95,336,96,256,58"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="160,147,102,188,99,184,155,148"/>
+<area shape="rect" id="Node000004" href="$main_8c.html" title="Laboratorio 1 &#45; Version 2 mediante BSP y HAL." alt="" coords="182,187,275,213"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="214,151,227,187,222,185,211,156"/>
+</map>

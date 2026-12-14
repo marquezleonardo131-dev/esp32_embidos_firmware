@@ -1,0 +1,7 @@
+<map id="components/bsp/include/bsp.h" name="components/bsp/include/bsp.h">
+<area shape="rect" id="Node000001" title="Board Support Package para la tarjeta PANTHER48." alt="" coords="74,5,236,48"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html" title="Implementacion del BSP para la tarjeta PANTHER48." alt="" coords="5,96,159,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,59,95,97,92,93,124,61"/>
+<area shape="rect" id="Node000003" href="$main_8c.html" title="Laboratorio 1 &#45; Version 2 mediante BSP y HAL." alt="" coords="182,96,275,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,57,220,96,215,95,183,62"/>
+</map>

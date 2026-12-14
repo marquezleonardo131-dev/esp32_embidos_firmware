@@ -1,0 +1,18 @@
+<map id="components/hal_2026/hal_timer.c" name="components/hal_2026/hal_timer.c">
+<area shape="rect" id="Node000001" title="Implementacion de la HAL Timer para ESP32." alt="" coords="99,5,248,48"/>
+<area shape="rect" id="Node000002" href="$hal__timer_8h.html" title="Capa de abstraccion de hardware para el Timer." alt="" coords="131,96,216,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,46,176,81,171,79,172,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,245,70,272"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="164,125,61,236,58,232,160,122"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="94,245,168,272"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="172,122,141,231,136,229,167,124"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="293,245,368,272"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="203,121,241,141,278,169,303,199,321,232,316,231,298,202,274,173,238,145,203,126"/>
+<area shape="rect" id="Node000006" href="$timer__2026_8h.html" title="Interfaz publica del driver Timer para ESP32." alt="" coords="168,171,264,197"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="182,121,204,158,198,157,180,126"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="186,200,84,242,82,237,184,195"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="204,197,158,238,155,233,199,199"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="237,195,300,237,295,237,235,200"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="192,245,270,272"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="220,196,228,231,223,229,217,200"/>
+</map>

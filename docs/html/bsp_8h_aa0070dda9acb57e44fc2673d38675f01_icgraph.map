@@ -1,0 +1,10 @@
+<map id="bsp_init_salidas" name="bsp_init_salidas">
+<area shape="rect" id="Node000001" title="Inicializa las salidas de la tarjeta." alt="" coords="291,29,405,56"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="374,14,366,10,348,8,332,10,323,15,321,20,325,30,320,28,315,21,319,11,330,5,348,3,368,5,379,15"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html#a3bebae8a3b9c783fb4ea7a8a2341b895" title="Inicializa los dispositivos GPIO de la tarjeta." alt="" coords="131,29,243,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="273,43,243,45,243,40,278,43"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="209,14,202,10,187,8,172,10,165,14,163,20,167,30,162,28,157,21,160,11,171,5,187,3,204,5,215,15"/>
+<area shape="rect" id="Node000003" href="$main_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70" title="Inicializa los recursos y ejecuta la aplicacion." alt="" coords="5,29,83,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="112,43,83,45,83,40,118,42"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="67,14,59,10,44,8,30,10,22,14,20,20,24,29,19,29,15,21,18,11,28,5,44,3,61,5,72,14"/>
+</map>

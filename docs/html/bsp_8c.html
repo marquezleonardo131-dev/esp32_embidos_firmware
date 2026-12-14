@@ -1,0 +1,868 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Referencia del archivo components/bsp/bsp.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('bsp_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo bsp.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementacion del BSP para la tarjeta PANTHER48.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="bsp_8h_source.html">bsp.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="hal__gpio_8h_source.html">hal_gpio.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en bsp.c:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c__incl.svg" width="374" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="bsp_8c_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a66ede431a7298e367b4df172c9ace502" id="r_a66ede431a7298e367b4df172c9ace502"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#a66ede431a7298e367b4df172c9ace502">bsp_gpio_salida</a> (uint8_t num)</td></tr>
+<tr class="memdesc:a66ede431a7298e367b4df172c9ace502"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura un GPIO como salida.  <br /></td></tr>
+<tr class="memitem:af65bed684673ba10145f9c3014159cff" id="r_af65bed684673ba10145f9c3014159cff"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#af65bed684673ba10145f9c3014159cff">bsp_gpio_entrada</a> (uint8_t num, <a class="el" href="group__gpio__types.html#gabed2d31f1fc772aa14ca0049729ebe9d">pull_type_e_t</a> pull_type)</td></tr>
+<tr class="memdesc:af65bed684673ba10145f9c3014159cff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura un GPIO como entrada.  <br /></td></tr>
+<tr class="memitem:aaaeb18f4597f2bca6905b5d251a4e0fe" id="r_aaaeb18f4597f2bca6905b5d251a4e0fe"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#aaaeb18f4597f2bca6905b5d251a4e0fe">bsp_gpio_write</a> (uint8_t num, bool state)</td></tr>
+<tr class="memdesc:aaaeb18f4597f2bca6905b5d251a4e0fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escribe un nivel logico en un GPIO.  <br /></td></tr>
+<tr class="memitem:adabccd83cedc9486eebc5cd9a6f84ec1" id="r_adabccd83cedc9486eebc5cd9a6f84ec1"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#adabccd83cedc9486eebc5cd9a6f84ec1">bsp_gpio_read</a> (uint8_t num, bool *state)</td></tr>
+<tr class="memdesc:adabccd83cedc9486eebc5cd9a6f84ec1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee el nivel logico de un GPIO.  <br /></td></tr>
+<tr class="memitem:a0d30e16435ca070421f437d8f3dacc81" id="r_a0d30e16435ca070421f437d8f3dacc81"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#a0d30e16435ca070421f437d8f3dacc81">bsp_led_write</a> (<a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *led, bool state)</td></tr>
+<tr class="memdesc:a0d30e16435ca070421f437d8f3dacc81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Controla un LED mediante un puntero.  <br /></td></tr>
+<tr class="memitem:a108ccd37e90463f09524faca30cf07c2" id="r_a108ccd37e90463f09524faca30cf07c2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a108ccd37e90463f09524faca30cf07c2">bsp_boton_read</a> (<a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *boton)</td></tr>
+<tr class="memdesc:a108ccd37e90463f09524faca30cf07c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee el estado logico de un boton.  <br /></td></tr>
+<tr class="memitem:aaaed6e6efc46ac69b4b70091d2dc4944" id="r_aaaed6e6efc46ac69b4b70091d2dc4944"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaaed6e6efc46ac69b4b70091d2dc4944">bsp_boton_pressed</a> (<a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *boton)</td></tr>
+<tr class="memdesc:aaaed6e6efc46ac69b4b70091d2dc4944"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detecta una nueva pulsacion del boton.  <br /></td></tr>
+<tr class="memitem:aa0070dda9acb57e44fc2673d38675f01" id="r_aa0070dda9acb57e44fc2673d38675f01"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#aa0070dda9acb57e44fc2673d38675f01">bsp_init_salidas</a> (void)</td></tr>
+<tr class="memdesc:aa0070dda9acb57e44fc2673d38675f01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa las salidas de la tarjeta.  <br /></td></tr>
+<tr class="memitem:adb6485a975b7616c7954d02f1c9fbcef" id="r_adb6485a975b7616c7954d02f1c9fbcef"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#adb6485a975b7616c7954d02f1c9fbcef">bsp_init_entradas</a> (void)</td></tr>
+<tr class="memdesc:adb6485a975b7616c7954d02f1c9fbcef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa las entradas de la tarjeta.  <br /></td></tr>
+<tr class="memitem:af59b19337808268bdf7c5d47c85af3be" id="r_af59b19337808268bdf7c5d47c85af3be"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#af59b19337808268bdf7c5d47c85af3be">bsp_rgb_write</a> (<a class="el" href="bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6">bsp_rgb_color_t</a> color)</td></tr>
+<tr class="memdesc:af59b19337808268bdf7c5d47c85af3be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Establece el color del LED RGB.  <br /></td></tr>
+<tr class="memitem:a3bebae8a3b9c783fb4ea7a8a2341b895" id="r_a3bebae8a3b9c783fb4ea7a8a2341b895"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#a3bebae8a3b9c783fb4ea7a8a2341b895">bsp_gpio_board</a> (void)</td></tr>
+<tr class="memdesc:a3bebae8a3b9c783fb4ea7a8a2341b895"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa los dispositivos GPIO de la tarjeta.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:aaa6b4c197e430202ff7af51c9128033c" id="r_aaa6b4c197e430202ff7af51c9128033c"><td class="memItemLeft">static const <a class="el" href="structhal__gpio__t.html">hal_gpio_t</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aaa6b4c197e430202ff7af51c9128033c">gpio</a> = &amp;<a class="el" href="hal__gpio_8c.html#a59d2fceab3ec134ee2afa679a393dbdc">HAL_GPIO</a></td></tr>
+<tr class="memitem:a09620cdf3befd626b69d1b95fc24ce3c" id="r_a09620cdf3befd626b69d1b95fc24ce3c"><td class="memItemLeft"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a09620cdf3befd626b69d1b95fc24ce3c">led_indicador</a></td></tr>
+<tr class="memdesc:a09620cdf3befd626b69d1b95fc24ce3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED indicador principal.  <br /></td></tr>
+<tr class="memitem:aa297b5daebc3d8658d7c60a089f9f640" id="r_aa297b5daebc3d8658d7c60a089f9f640"><td class="memItemLeft"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa297b5daebc3d8658d7c60a089f9f640">boton_izquierdo</a></td></tr>
+<tr class="memdesc:aa297b5daebc3d8658d7c60a089f9f640"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boton izquierdo de la tarjeta.  <br /></td></tr>
+<tr class="memitem:a332b5bcb80aaadaa52c41781749f6463" id="r_a332b5bcb80aaadaa52c41781749f6463"><td class="memItemLeft"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a332b5bcb80aaadaa52c41781749f6463">boton_derecho</a></td></tr>
+<tr class="memdesc:a332b5bcb80aaadaa52c41781749f6463"><td class="mdescLeft">&#160;</td><td class="mdescRight">Boton derecho de la tarjeta.  <br /></td></tr>
+<tr class="memitem:a90acd4f5557806e2b8482ec98b20b941" id="r_a90acd4f5557806e2b8482ec98b20b941"><td class="memItemLeft">static <a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a90acd4f5557806e2b8482ec98b20b941">led_rojo</a></td></tr>
+<tr class="memitem:ac11ea39bad7e2a4dea881f488f9af36f" id="r_ac11ea39bad7e2a4dea881f488f9af36f"><td class="memItemLeft">static <a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac11ea39bad7e2a4dea881f488f9af36f">led_verde</a></td></tr>
+<tr class="memitem:aa0a705a5732d701b4abd26f6c47efb23" id="r_aa0a705a5732d701b4abd26f6c47efb23"><td class="memItemLeft">static <a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa0a705a5732d701b4abd26f6c47efb23">led_azul</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Implementacion del BSP para la tarjeta PANTHER48. </p>
+<p>Gestion de dispositivos mediante punteros a estructuras y funciones de la HAL. </p><dl class="section version"><dt>Versión</dt><dd>1.0 </dd></dl>
+<dl class="section date"><dt>Fecha</dt><dd>2026 </dd></dl>
+
+<p class="definition">Definición en el archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="aaaed6e6efc46ac69b4b70091d2dc4944" name="aaaed6e6efc46ac69b4b70091d2dc4944"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaed6e6efc46ac69b4b70091d2dc4944">&#9670;&#160;</a></span>bsp_boton_pressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool bsp_boton_pressed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *</td>          <td class="paramname"><span class="paramname"><em>boton</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Detecta una nueva pulsacion del boton. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">boton</td><td>Puntero a la estructura del boton. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>true cuando se detecta una pulsacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00192">192</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00192">bsp_boton_pressed()</a>, <a class="el" href="bsp_8c_source.html#l00153">bsp_boton_read()</a>, <a class="el" href="bsp_8h_source.html#l00103">bsp_gpio_config_e_t::state</a> y <a class="el" href="bsp_8h_source.html#l00104">bsp_gpio_config_e_t::state_old</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00192">bsp_boton_pressed()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aaaed6e6efc46ac69b4b70091d2dc4944_cgraph.svg" width="307" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aaaed6e6efc46ac69b4b70091d2dc4944_icgraph.svg" width="146" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a108ccd37e90463f09524faca30cf07c2" name="a108ccd37e90463f09524faca30cf07c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a108ccd37e90463f09524faca30cf07c2">&#9670;&#160;</a></span>bsp_boton_read()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool bsp_boton_read </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *</td>          <td class="paramname"><span class="paramname"><em>boton</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lee el estado logico de un boton. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">boton</td><td>Puntero a la estructura del boton. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado del boton. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00153">153</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00153">bsp_boton_read()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a>, <a class="el" href="bsp_8h_source.html#l00102">bsp_gpio_config_e_t::inv_logic</a>, <a class="el" href="bsp_8h_source.html#l00098">bsp_gpio_config_e_t::pin</a>, <a class="el" href="hal__gpio_8h_source.html#l00067">hal_gpio_t::read</a>, <a class="el" href="bsp_8h_source.html#l00103">bsp_gpio_config_e_t::state</a> y <a class="el" href="bsp_8h_source.html#l00104">bsp_gpio_config_e_t::state_old</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00192">bsp_boton_pressed()</a>, <a class="el" href="bsp_8c_source.html#l00153">bsp_boton_read()</a> y <a class="el" href="main_8c_source.html#l00526">procesar_boton()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a108ccd37e90463f09524faca30cf07c2_cgraph.svg" width="124" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a108ccd37e90463f09524faca30cf07c2_icgraph.svg" width="547" height="136"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3bebae8a3b9c783fb4ea7a8a2341b895" name="a3bebae8a3b9c783fb4ea7a8a2341b895"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bebae8a3b9c783fb4ea7a8a2341b895">&#9670;&#160;</a></span>bsp_gpio_board()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_gpio_board </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa los dispositivos GPIO de la tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00383">383</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00383">bsp_gpio_board()</a>, <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a> y <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="main_8c_source.html#l00136">app_main()</a> y <a class="el" href="bsp_8c_source.html#l00383">bsp_gpio_board()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a3bebae8a3b9c783fb4ea7a8a2341b895_cgraph.svg" width="444" height="136"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a3bebae8a3b9c783fb4ea7a8a2341b895_icgraph.svg" width="248" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af65bed684673ba10145f9c3014159cff" name="af65bed684673ba10145f9c3014159cff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af65bed684673ba10145f9c3014159cff">&#9670;&#160;</a></span>bsp_gpio_entrada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_gpio_entrada </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__gpio__types.html#gabed2d31f1fc772aa14ca0049729ebe9d">pull_type_e_t</a></td>          <td class="paramname"><span class="paramname"><em>pull_type</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Configura un GPIO como entrada. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+    <tr><td class="paramname">pull_type</td><td>Configuracion de resistencia interna. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00090">90</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00090">bsp_gpio_entrada()</a>, <a class="el" href="hal__gpio_8h_source.html#l00041">hal_gpio_t::entrada</a> y <a class="el" href="bsp_8c_source.html#l00017">gpio</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00090">bsp_gpio_entrada()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_af65bed684673ba10145f9c3014159cff_cgraph.svg" width="135" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_af65bed684673ba10145f9c3014159cff_icgraph.svg" width="135" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="adabccd83cedc9486eebc5cd9a6f84ec1" name="adabccd83cedc9486eebc5cd9a6f84ec1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adabccd83cedc9486eebc5cd9a6f84ec1">&#9670;&#160;</a></span>bsp_gpio_read()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_gpio_read </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>state</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lee el nivel logico de un GPIO. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Nivel logico del pin. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00106">106</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00106">bsp_gpio_read()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a> y <a class="el" href="hal__gpio_8h_source.html#l00067">hal_gpio_t::read</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00106">bsp_gpio_read()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_adabccd83cedc9486eebc5cd9a6f84ec1_cgraph.svg" width="116" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_adabccd83cedc9486eebc5cd9a6f84ec1_icgraph.svg" width="116" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a66ede431a7298e367b4df172c9ace502" name="a66ede431a7298e367b4df172c9ace502"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66ede431a7298e367b4df172c9ace502">&#9670;&#160;</a></span>bsp_gpio_salida()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_gpio_salida </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>num</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Configura un GPIO como salida. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00085">85</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00085">bsp_gpio_salida()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a> y <a class="el" href="hal__gpio_8h_source.html#l00033">hal_gpio_t::salida</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00085">bsp_gpio_salida()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a66ede431a7298e367b4df172c9ace502_cgraph.svg" width="126" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a66ede431a7298e367b4df172c9ace502_icgraph.svg" width="126" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aaaeb18f4597f2bca6905b5d251a4e0fe" name="aaaeb18f4597f2bca6905b5d251a4e0fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaeb18f4597f2bca6905b5d251a4e0fe">&#9670;&#160;</a></span>bsp_gpio_write()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_gpio_write </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>state</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Escribe un nivel logico en un GPIO. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+    <tr><td class="paramname">state</td><td>Nivel logico. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00098">98</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00098">bsp_gpio_write()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a> y <a class="el" href="hal__gpio_8h_source.html#l00052">hal_gpio_t::write</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00098">bsp_gpio_write()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aaaeb18f4597f2bca6905b5d251a4e0fe_cgraph.svg" width="119" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aaaeb18f4597f2bca6905b5d251a4e0fe_icgraph.svg" width="119" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="adb6485a975b7616c7954d02f1c9fbcef" name="adb6485a975b7616c7954d02f1c9fbcef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb6485a975b7616c7954d02f1c9fbcef">&#9670;&#160;</a></span>bsp_init_entradas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_init_entradas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa las entradas de la tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00258">258</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00046">boton_derecho</a>, <a class="el" href="bsp_8c_source.html#l00036">boton_izquierdo</a>, <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a>, <a class="el" href="hal__gpio_8h_source.html#l00041">hal_gpio_t::entrada</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a>, <a class="el" href="bsp_8h_source.html#l00102">bsp_gpio_config_e_t::inv_logic</a>, <a class="el" href="bsp_8h_source.html#l00098">bsp_gpio_config_e_t::pin</a>, <a class="el" href="bsp_8h_source.html#l00100">bsp_gpio_config_e_t::pull_mode</a>, <a class="el" href="hal__gpio_8h_source.html#l00067">hal_gpio_t::read</a>, <a class="el" href="bsp_8h_source.html#l00103">bsp_gpio_config_e_t::state</a> y <a class="el" href="bsp_8h_source.html#l00104">bsp_gpio_config_e_t::state_old</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00383">bsp_gpio_board()</a> y <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_adb6485a975b7616c7954d02f1c9fbcef_cgraph.svg" width="135" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_adb6485a975b7616c7954d02f1c9fbcef_icgraph.svg" width="420" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa0070dda9acb57e44fc2673d38675f01" name="aa0070dda9acb57e44fc2673d38675f01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0070dda9acb57e44fc2673d38675f01">&#9670;&#160;</a></span>bsp_init_salidas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_init_salidas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa las salidas de la tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00216">216</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a>, <a class="el" href="bsp_8c_source.html#l00115">bsp_led_write()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a>, <a class="el" href="bsp_8c_source.html#l00074">led_azul</a>, <a class="el" href="bsp_8c_source.html#l00023">led_indicador</a>, <a class="el" href="bsp_8c_source.html#l00060">led_rojo</a>, <a class="el" href="bsp_8c_source.html#l00067">led_verde</a>, <a class="el" href="bsp_8h_source.html#l00098">bsp_gpio_config_e_t::pin</a> y <a class="el" href="hal__gpio_8h_source.html#l00033">hal_gpio_t::salida</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00383">bsp_gpio_board()</a> y <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aa0070dda9acb57e44fc2673d38675f01_cgraph.svg" width="275" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_aa0070dda9acb57e44fc2673d38675f01_icgraph.svg" width="411" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0d30e16435ca070421f437d8f3dacc81" name="a0d30e16435ca070421f437d8f3dacc81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d30e16435ca070421f437d8f3dacc81">&#9670;&#160;</a></span>bsp_led_write()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_led_write </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> *</td>          <td class="paramname"><span class="paramname"><em>led</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>state</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Controla un LED mediante un puntero. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">led</td><td>Puntero a la estructura del LED. </td></tr>
+    <tr><td class="paramname">state</td><td>Estado logico deseado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00115">115</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00115">bsp_led_write()</a>, <a class="el" href="bsp_8c_source.html#l00017">gpio</a>, <a class="el" href="bsp_8h_source.html#l00102">bsp_gpio_config_e_t::inv_logic</a>, <a class="el" href="bsp_8h_source.html#l00098">bsp_gpio_config_e_t::pin</a>, <a class="el" href="bsp_8h_source.html#l00103">bsp_gpio_config_e_t::state</a>, <a class="el" href="bsp_8h_source.html#l00104">bsp_gpio_config_e_t::state_old</a> y <a class="el" href="hal__gpio_8h_source.html#l00052">hal_gpio_t::write</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="main_8c_source.html#l00234">actualizar_led_indicador()</a>, <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a>, <a class="el" href="bsp_8c_source.html#l00115">bsp_led_write()</a>, <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a>, <a class="el" href="main_8c_source.html#l00276">cambiar_estado()</a> y <a class="el" href="main_8c_source.html#l00195">configurar_periodo_led()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a0d30e16435ca070421f437d8f3dacc81_cgraph.svg" width="112" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_a0d30e16435ca070421f437d8f3dacc81_icgraph.svg" width="100%" height="581"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af59b19337808268bdf7c5d47c85af3be" name="af59b19337808268bdf7c5d47c85af3be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af59b19337808268bdf7c5d47c85af3be">&#9670;&#160;</a></span>bsp_rgb_write()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t bsp_rgb_write </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="bsp_8h.html#ae3fce8dbfb2e7a4d1fa42fa50c7ca7e6">bsp_rgb_color_t</a></td>          <td class="paramname"><span class="paramname"><em>color</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Establece el color del LED RGB. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">color</td><td>Color seleccionado. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00310">310</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="bsp_8c_source.html#l00115">bsp_led_write()</a>, <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a>, <a class="el" href="bsp_8c_source.html#l00074">led_azul</a>, <a class="el" href="bsp_8c_source.html#l00060">led_rojo</a>, <a class="el" href="bsp_8c_source.html#l00067">led_verde</a>, <a class="el" href="bsp_8h_source.html#l00063">RGB_AMARILLO</a>, <a class="el" href="bsp_8h_source.html#l00057">RGB_APAGADO</a>, <a class="el" href="bsp_8h_source.html#l00060">RGB_AZUL</a>, <a class="el" href="bsp_8h_source.html#l00064">RGB_BLANCO</a>, <a class="el" href="bsp_8h_source.html#l00061">RGB_CIAN</a>, <a class="el" href="bsp_8h_source.html#l00062">RGB_MAGENTA</a>, <a class="el" href="bsp_8h_source.html#l00058">RGB_ROJO</a> y <a class="el" href="bsp_8h_source.html#l00059">RGB_VERDE</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a> y <a class="el" href="main_8c_source.html#l00438">led_rgb_color()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_af59b19337808268bdf7c5d47c85af3be_cgraph.svg" width="263" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="bsp_8c_af59b19337808268bdf7c5d47c85af3be_icgraph.svg" width="100%" height="450"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="a332b5bcb80aaadaa52c41781749f6463" name="a332b5bcb80aaadaa52c41781749f6463"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a332b5bcb80aaadaa52c41781749f6463">&#9670;&#160;</a></span>boton_derecho</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> boton_derecho</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                  = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_enumvalue" href="bsp_8h.html#abea63984237aa648367868486771a57fa47cbdd0c2d76a4774558eb80394d5c66">BTN_DER</a>,</div>
+<div class="line">    .pull_mode = <a class="code hl_enumvalue" href="group__gpio__types.html#ggabed2d31f1fc772aa14ca0049729ebe9da1afefdc7c03755ef5029a1e8eb14ec1e">PULLUP</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">true</span>,</div>
+<div class="line">    .state = <span class="keyword">false</span>,</div>
+<div class="line">    .state_old = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_abea63984237aa648367868486771a57fa47cbdd0c2d76a4774558eb80394d5c66"><div class="ttname"><a href="bsp_8h.html#abea63984237aa648367868486771a57fa47cbdd0c2d76a4774558eb80394d5c66">BTN_DER</a></div><div class="ttdeci">@ BTN_DER</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00040">bsp.h:40</a></div></div>
+<div class="ttc" id="agroup__gpio__types_html_ggabed2d31f1fc772aa14ca0049729ebe9da1afefdc7c03755ef5029a1e8eb14ec1e"><div class="ttname"><a href="group__gpio__types.html#ggabed2d31f1fc772aa14ca0049729ebe9da1afefdc7c03755ef5029a1e8eb14ec1e">PULLUP</a></div><div class="ttdeci">@ PULLUP</div><div class="ttdoc">Resistencia pull-up.</div><div class="ttdef"><b>Definición</b> <a href="gpio__2026_8h_source.html#l00048">gpio_2026.h:48</a></div></div>
+</div><!-- fragment -->
+<p>Boton derecho de la tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00046">46</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a> y <a class="el" href="main_8c_source.html#l00608">process()</a>.</p>
+
+</div>
+</div>
+<a id="aa297b5daebc3d8658d7c60a089f9f640" name="aa297b5daebc3d8658d7c60a089f9f640"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa297b5daebc3d8658d7c60a089f9f640">&#9670;&#160;</a></span>boton_izquierdo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> boton_izquierdo</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                    = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_enumvalue" href="bsp_8h.html#abea63984237aa648367868486771a57fa9483c32f5fc9400afc2022fc24699688">BTN_IZQ</a>,</div>
+<div class="line">    .pull_mode = <a class="code hl_enumvalue" href="group__gpio__types.html#ggabed2d31f1fc772aa14ca0049729ebe9da1afefdc7c03755ef5029a1e8eb14ec1e">PULLUP</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">true</span>,</div>
+<div class="line">    .state = <span class="keyword">false</span>,</div>
+<div class="line">    .state_old = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_abea63984237aa648367868486771a57fa9483c32f5fc9400afc2022fc24699688"><div class="ttname"><a href="bsp_8h.html#abea63984237aa648367868486771a57fa9483c32f5fc9400afc2022fc24699688">BTN_IZQ</a></div><div class="ttdeci">@ BTN_IZQ</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00039">bsp.h:39</a></div></div>
+</div><!-- fragment -->
+<p>Boton izquierdo de la tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00036">36</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a> y <a class="el" href="main_8c_source.html#l00608">process()</a>.</p>
+
+</div>
+</div>
+<a id="aaa6b4c197e430202ff7af51c9128033c" name="aaa6b4c197e430202ff7af51c9128033c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa6b4c197e430202ff7af51c9128033c">&#9670;&#160;</a></span>gpio</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structhal__gpio__t.html">hal_gpio_t</a>* gpio = &amp;<a class="el" href="hal__gpio_8c.html#a59d2fceab3ec134ee2afa679a393dbdc">HAL_GPIO</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00017">17</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00153">bsp_boton_read()</a>, <a class="el" href="bsp_8c_source.html#l00090">bsp_gpio_entrada()</a>, <a class="el" href="bsp_8c_source.html#l00106">bsp_gpio_read()</a>, <a class="el" href="bsp_8c_source.html#l00085">bsp_gpio_salida()</a>, <a class="el" href="bsp_8c_source.html#l00098">bsp_gpio_write()</a>, <a class="el" href="bsp_8c_source.html#l00258">bsp_init_entradas()</a>, <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a> y <a class="el" href="bsp_8c_source.html#l00115">bsp_led_write()</a>.</p>
+
+</div>
+</div>
+<a id="aa0a705a5732d701b4abd26f6c47efb23" name="aa0a705a5732d701b4abd26f6c47efb23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0a705a5732d701b4abd26f6c47efb23">&#9670;&#160;</a></span>led_azul</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> led_azul</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                    = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_enumvalue" href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba6b84a5ce4060faf1567b08a007809c19">LEDB</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_a83251cfbe73f66963c2403119efb67bba6b84a5ce4060faf1567b08a007809c19"><div class="ttname"><a href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba6b84a5ce4060faf1567b08a007809c19">LEDB</a></div><div class="ttdeci">@ LEDB</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00032">bsp.h:32</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00074">74</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a> y <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a>.</p>
+
+</div>
+</div>
+<a id="a09620cdf3befd626b69d1b95fc24ce3c" name="a09620cdf3befd626b69d1b95fc24ce3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09620cdf3befd626b69d1b95fc24ce3c">&#9670;&#160;</a></span>led_indicador</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> led_indicador</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                  = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_define" href="bsp_8h.html#ad09fe5bf321b9a2de26bd5e5b9af6424">LED2</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">false</span>,</div>
+<div class="line">    .state = <span class="keyword">false</span>,</div>
+<div class="line">    .state_old = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_ad09fe5bf321b9a2de26bd5e5b9af6424"><div class="ttname"><a href="bsp_8h.html#ad09fe5bf321b9a2de26bd5e5b9af6424">LED2</a></div><div class="ttdeci">#define LED2</div><div class="ttdoc">Pines de los LED indicadores.</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00024">bsp.h:24</a></div></div>
+</div><!-- fragment -->
+<p>LED indicador principal. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00023">23</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="main_8c_source.html#l00234">actualizar_led_indicador()</a>, <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a>, <a class="el" href="main_8c_source.html#l00276">cambiar_estado()</a> y <a class="el" href="main_8c_source.html#l00195">configurar_periodo_led()</a>.</p>
+
+</div>
+</div>
+<a id="a90acd4f5557806e2b8482ec98b20b941" name="a90acd4f5557806e2b8482ec98b20b941"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90acd4f5557806e2b8482ec98b20b941">&#9670;&#160;</a></span>led_rojo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> led_rojo</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                    = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_enumvalue" href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba1047404ead1e10ea23022540d74bfd85">LEDR</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_a83251cfbe73f66963c2403119efb67bba1047404ead1e10ea23022540d74bfd85"><div class="ttname"><a href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba1047404ead1e10ea23022540d74bfd85">LEDR</a></div><div class="ttdeci">@ LEDR</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00034">bsp.h:34</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00060">60</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a> y <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a>.</p>
+
+</div>
+</div>
+<a id="ac11ea39bad7e2a4dea881f488f9af36f" name="ac11ea39bad7e2a4dea881f488f9af36f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac11ea39bad7e2a4dea881f488f9af36f">&#9670;&#160;</a></span>led_verde</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structbsp__gpio__config__e__t.html">bsp_gpio_config_e_t</a> led_verde</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">                                     = {</div>
+<div class="line"> </div>
+<div class="line">    .pin = <a class="code hl_enumvalue" href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba53a4dc618c6dcc752ba0e6f4e64fed22">LEDG</a>,</div>
+<div class="line">    .inv_logic = <span class="keyword">false</span></div>
+<div class="line"> </div>
+<div class="line">}</div>
+<div class="ttc" id="absp_8h_html_a83251cfbe73f66963c2403119efb67bba53a4dc618c6dcc752ba0e6f4e64fed22"><div class="ttname"><a href="bsp_8h.html#a83251cfbe73f66963c2403119efb67bba53a4dc618c6dcc752ba0e6f4e64fed22">LEDG</a></div><div class="ttdeci">@ LEDG</div><div class="ttdef"><b>Definición</b> <a href="bsp_8h_source.html#l00033">bsp.h:33</a></div></div>
+</div><!-- fragment -->
+<p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00067">67</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="bsp_8c_source.html#l00216">bsp_init_salidas()</a> y <a class="el" href="bsp_8c_source.html#l00310">bsp_rgb_write()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_786e6049e0af68efffb472b00dfc436a.html">bsp</a></li><li class="navelem"><a href="bsp_8c.html">bsp.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

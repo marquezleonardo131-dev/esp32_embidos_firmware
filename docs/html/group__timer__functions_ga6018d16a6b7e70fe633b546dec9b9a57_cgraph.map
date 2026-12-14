@@ -1,0 +1,7 @@
+<map id="timer_set_alarm" name="timer_set_alarm">
+<area shape="rect" id="Node000001" title="Configura y habilita una alarma." alt="" coords="5,29,120,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="36,29,32,21,35,11,46,5,63,3,80,5,91,14,86,14,79,10,62,8,47,10,40,14,38,20,42,29"/>
+<area shape="rect" id="Node000002" href="$group__timer__private.html#gadb6725d4ad581e81a437e3f33bc3e45d" title="Verifica si el temporizador seleccionado es valido." alt="" coords="168,29,252,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="120,40,155,42,150,43,120,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="184,28,180,21,183,11,193,5,210,3,228,5,238,15,233,14,226,10,210,8,195,10,187,14,185,20,189,30"/>
+</map>

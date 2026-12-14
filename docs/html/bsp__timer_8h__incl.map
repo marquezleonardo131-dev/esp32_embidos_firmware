@@ -1,0 +1,21 @@
+<map id="components/bsp/include/bsp_timer.h" name="components/bsp/include/bsp_timer.h">
+<area shape="rect" id="Node000001" title="Interfaz BSP para los temporizadores de la tarjeta." alt="" coords="195,5,357,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,245,70,272"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,50,182,71,137,98,94,132,58,172,46,201,41,231,36,229,41,199,54,169,90,128,134,93,180,66,225,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="195,245,269,272"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="279,46,283,96,283,123,267,182,247,233,243,229,262,181,278,122,278,96,276,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="293,245,368,272"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="285,46,301,95,329,231,324,229,296,97,283,51"/>
+<area shape="rect" id="Node000005" href="$hal__timer_8h.html" title="Capa de abstraccion de hardware para el Timer." alt="" coords="183,96,268,123"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="265,47,244,84,239,81,261,51"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="180,121,131,141,105,155,82,173,61,201,47,232,43,230,56,198,78,169,102,150,129,136,184,118"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="228,122,233,231,228,229,224,125"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="236,121,316,232,310,233,233,125"/>
+<area shape="rect" id="Node000006" href="$timer__2026_8h.html" title="Interfaz publica del driver Timer para ESP32." alt="" coords="92,171,188,197"/>
+<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="213,122,168,163,165,159,208,125"/>
+<area shape="poly" id="edge12_Node000006_Node000002" title=" " alt="" coords="125,197,70,238,67,234,120,198"/>
+<area shape="poly" id="edge11_Node000006_Node000003" title=" " alt="" coords="157,195,207,236,202,236,155,200"/>
+<area shape="poly" id="edge9_Node000006_Node000004" title=" " alt="" coords="174,195,286,238,281,240,173,200"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="94,245,171,272"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="141,196,138,231,133,228,137,200"/>
+</map>

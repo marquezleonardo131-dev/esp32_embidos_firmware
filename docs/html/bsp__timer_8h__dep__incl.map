@@ -1,0 +1,7 @@
+<map id="components/bsp/include/bsp_timer.h" name="components/bsp/include/bsp_timer.h">
+<area shape="rect" id="Node000001" title="Interfaz BSP para los temporizadores de la tarjeta." alt="" coords="66,5,228,48"/>
+<area shape="rect" id="Node000002" href="$bsp__timer_8c.html" title="Implementacion del BSP Timer." alt="" coords="5,96,148,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,59,95,98,91,94,119,61"/>
+<area shape="rect" id="Node000003" href="$main_8c.html" title="Laboratorio 1 &#45; Version 2 mediante BSP y HAL." alt="" coords="172,104,264,131"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,58,211,104,205,103,172,62"/>
+</map>

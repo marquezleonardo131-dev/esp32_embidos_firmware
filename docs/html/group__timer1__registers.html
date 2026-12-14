@@ -1,0 +1,414 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Registros del Timer 1</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__timer1__registers.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Registros del Timer 1 </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Registros de hardware del temporizador 1 del grupo 0.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:gaf8c52225d439879476c0467ac93b8709" id="r_gaf8c52225d439879476c0467ac93b8709"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#gaf8c52225d439879476c0467ac93b8709">ptr_timg_t1config</a> = (uint32_t *)0x3FF5F024UL</td></tr>
+<tr class="memdesc:gaf8c52225d439879476c0467ac93b8709"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registro de configuracion.  <br /></td></tr>
+<tr class="memitem:gab3aaca4668839fc73c55f198ca317645" id="r_gab3aaca4668839fc73c55f198ca317645"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#gab3aaca4668839fc73c55f198ca317645">ptr_timg_t1lo</a> = (uint32_t *)0x3FF5F028UL</td></tr>
+<tr class="memdesc:gab3aaca4668839fc73c55f198ca317645"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte baja del contador.  <br /></td></tr>
+<tr class="memitem:ga8eafafd5e13d25180096fefcf0f982cb" id="r_ga8eafafd5e13d25180096fefcf0f982cb"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#ga8eafafd5e13d25180096fefcf0f982cb">ptr_timg_t1hi</a> = (uint32_t *)0x3FF5F02CUL</td></tr>
+<tr class="memdesc:ga8eafafd5e13d25180096fefcf0f982cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte alta del contador.  <br /></td></tr>
+<tr class="memitem:ga57e6e756cb48bd5e7fc74e0bf18b3c4e" id="r_ga57e6e756cb48bd5e7fc74e0bf18b3c4e"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#ga57e6e756cb48bd5e7fc74e0bf18b3c4e">ptr_timg_t1update</a> = (uint32_t *)0x3FF5F030UL</td></tr>
+<tr class="memdesc:ga57e6e756cb48bd5e7fc74e0bf18b3c4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actualizacion del valor de lectura.  <br /></td></tr>
+<tr class="memitem:ga136096b449dcfa821e7daa26b6cc85d2" id="r_ga136096b449dcfa821e7daa26b6cc85d2"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#ga136096b449dcfa821e7daa26b6cc85d2">ptr_timg_t1alarmlo</a> = (uint32_t *)0x3FF5F034UL</td></tr>
+<tr class="memdesc:ga136096b449dcfa821e7daa26b6cc85d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte baja de la alarma.  <br /></td></tr>
+<tr class="memitem:ga5e5fd81704d6098aa1f96e140790ea20" id="r_ga5e5fd81704d6098aa1f96e140790ea20"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#ga5e5fd81704d6098aa1f96e140790ea20">ptr_timg_t1alarmhi</a> = (uint32_t *)0x3FF5F038UL</td></tr>
+<tr class="memdesc:ga5e5fd81704d6098aa1f96e140790ea20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte alta de la alarma.  <br /></td></tr>
+<tr class="memitem:ga371f0573ccede89ff72ef0bf8b8aa0a5" id="r_ga371f0573ccede89ff72ef0bf8b8aa0a5"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#ga371f0573ccede89ff72ef0bf8b8aa0a5">ptr_timg_t1loadlo</a> = (uint32_t *)0x3FF5F03CUL</td></tr>
+<tr class="memdesc:ga371f0573ccede89ff72ef0bf8b8aa0a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte baja del valor de recarga.  <br /></td></tr>
+<tr class="memitem:gaf54b9ba58dead58b05a355f646c142c3" id="r_gaf54b9ba58dead58b05a355f646c142c3"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#gaf54b9ba58dead58b05a355f646c142c3">ptr_timg_t1loadhi</a> = (uint32_t *)0x3FF5F040UL</td></tr>
+<tr class="memdesc:gaf54b9ba58dead58b05a355f646c142c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parte alta del valor de recarga.  <br /></td></tr>
+<tr class="memitem:gab0452aeff92e13269c67e872db7f3917" id="r_gab0452aeff92e13269c67e872db7f3917"><td class="memItemLeft">static volatile uint32_t *const&#160;</td><td class="memItemRight"><a class="el" href="#gab0452aeff92e13269c67e872db7f3917">ptr_timg_t1load</a> = (uint32_t *)0x3FF5F044UL</td></tr>
+<tr class="memdesc:gab0452aeff92e13269c67e872db7f3917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aplica el valor de recarga al contador.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Registros de hardware del temporizador 1 del grupo 0. </p>
+<p>Permiten configurar, controlar y consultar el segundo temporizador del grupo 0 del ESP32. </p>
+</div><a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ga5e5fd81704d6098aa1f96e140790ea20" name="ga5e5fd81704d6098aa1f96e140790ea20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5e5fd81704d6098aa1f96e140790ea20">&#9670;&#160;</a></span>ptr_timg_t1alarmhi</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1alarmhi = (uint32_t *)0x3FF5F038UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte alta de la alarma. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00067">67</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00274">timer_set_alarm()</a>.</p>
+
+</div>
+</div>
+<a id="ga136096b449dcfa821e7daa26b6cc85d2" name="ga136096b449dcfa821e7daa26b6cc85d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga136096b449dcfa821e7daa26b6cc85d2">&#9670;&#160;</a></span>ptr_timg_t1alarmlo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1alarmlo = (uint32_t *)0x3FF5F034UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte baja de la alarma. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00066">66</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00274">timer_set_alarm()</a>.</p>
+
+</div>
+</div>
+<a id="gaf8c52225d439879476c0467ac93b8709" name="gaf8c52225d439879476c0467ac93b8709"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf8c52225d439879476c0467ac93b8709">&#9670;&#160;</a></span>ptr_timg_t1config</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1config = (uint32_t *)0x3FF5F024UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Registro de configuracion. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00062">62</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00357">timer_clear_alarm()</a>, <a class="el" href="timer__2026_8c_source.html#l00068">timer_init()</a>, <a class="el" href="timer__2026_8c_source.html#l00274">timer_set_alarm()</a>, <a class="el" href="timer__2026_8c_source.html#l00156">timer_start()</a> y <a class="el" href="timer__2026_8c_source.html#l00174">timer_stop()</a>.</p>
+
+</div>
+</div>
+<a id="ga8eafafd5e13d25180096fefcf0f982cb" name="ga8eafafd5e13d25180096fefcf0f982cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8eafafd5e13d25180096fefcf0f982cb">&#9670;&#160;</a></span>ptr_timg_t1hi</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1hi = (uint32_t *)0x3FF5F02CUL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte alta del contador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00064">64</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00226">timer_read()</a>.</p>
+
+</div>
+</div>
+<a id="gab3aaca4668839fc73c55f198ca317645" name="gab3aaca4668839fc73c55f198ca317645"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab3aaca4668839fc73c55f198ca317645">&#9670;&#160;</a></span>ptr_timg_t1lo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1lo = (uint32_t *)0x3FF5F028UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte baja del contador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00063">63</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00226">timer_read()</a>.</p>
+
+</div>
+</div>
+<a id="gab0452aeff92e13269c67e872db7f3917" name="gab0452aeff92e13269c67e872db7f3917"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab0452aeff92e13269c67e872db7f3917">&#9670;&#160;</a></span>ptr_timg_t1load</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1load = (uint32_t *)0x3FF5F044UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Aplica el valor de recarga al contador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00070">70</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a>.</p>
+
+</div>
+</div>
+<a id="gaf54b9ba58dead58b05a355f646c142c3" name="gaf54b9ba58dead58b05a355f646c142c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf54b9ba58dead58b05a355f646c142c3">&#9670;&#160;</a></span>ptr_timg_t1loadhi</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1loadhi = (uint32_t *)0x3FF5F040UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte alta del valor de recarga. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00069">69</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a>.</p>
+
+</div>
+</div>
+<a id="ga371f0573ccede89ff72ef0bf8b8aa0a5" name="ga371f0573ccede89ff72ef0bf8b8aa0a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga371f0573ccede89ff72ef0bf8b8aa0a5">&#9670;&#160;</a></span>ptr_timg_t1loadlo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1loadlo = (uint32_t *)0x3FF5F03CUL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parte baja del valor de recarga. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00068">68</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a>.</p>
+
+</div>
+</div>
+<a id="ga57e6e756cb48bd5e7fc74e0bf18b3c4e" name="ga57e6e756cb48bd5e7fc74e0bf18b3c4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga57e6e756cb48bd5e7fc74e0bf18b3c4e">&#9670;&#160;</a></span>ptr_timg_t1update</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint32_t* const ptr_timg_t1update = (uint32_t *)0x3FF5F030UL</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Actualizacion del valor de lectura. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__config__2026_8h_source.html#l00065">65</a> del archivo <a class="el" href="timer__config__2026_8h_source.html">timer_config_2026.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00226">timer_read()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

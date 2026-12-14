@@ -1,0 +1,48 @@
+<map id="main/main.c" name="main/main.c">
+<area shape="rect" id="Node000001" title="Laboratorio 1 &#45; Version 2 mediante BSP y HAL." alt="" coords="776,5,868,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,80,66,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="773,23,484,39,286,56,85,83,83,83,79,79,84,77,285,51,483,34,778,20"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="312,304,386,331"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="773,22,627,34,430,55,333,73,246,95,176,123,150,139,131,156,119,180,122,202,138,223,163,243,230,276,300,302,294,302,227,281,160,247,134,227,117,204,114,179,127,153,147,135,173,118,244,90,332,67,430,50,626,28,778,21"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="805,304,869,331"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="838,30,873,62,914,107,953,164,969,196,979,229,983,243,979,257,960,278,936,294,885,312,884,307,934,289,957,274,974,255,978,243,974,230,964,198,949,167,910,111,869,65,837,35"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="1076,80,1219,107"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="869,28,1079,76,1073,77,869,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1243,80,1348,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="869,24,1230,79,1225,80,869,29"/>
+<area shape="rect" id="Node000007" href="$bsp_8h.html" title="Board Support Package para la tarjeta PANTHER48." alt="" coords="540,80,593,107"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="775,33,609,83,607,78,780,32"/>
+<area shape="rect" id="Node000013" href="$bsp__timer_8h.html" title="Interfaz BSP para los temporizadores de la tarjeta." alt="" coords="778,80,867,107"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="824,30,824,66,820,63,821,35"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="537,97,476,104,398,115,326,132,299,143,282,156,267,180,264,203,270,227,282,255,296,276,316,295,311,294,292,279,277,257,265,229,259,203,262,179,277,153,296,138,324,127,397,109,475,99,542,95"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="593,95,713,114,774,131,797,141,813,153,833,185,843,221,845,258,843,290,839,287,840,258,838,222,828,187,810,156,795,146,772,136,712,119,593,100"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="141,155,210,181"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="538,102,229,157,226,158,224,153,228,152,540,97"/>
+<area shape="rect" id="Node000009" href="$hal__gpio_8h.html" title="Capa de abstraccion del hardware GPIO." alt="" coords="526,155,606,181"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="568,105,568,140,564,138,565,109"/>
+<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="523,173,492,181,453,191,416,207,383,231,364,259,354,291,351,287,360,257,379,227,413,203,452,186,490,175,528,172"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="592,179,686,227,806,296,800,296,684,232,591,184"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="647,304,722,331"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="597,179,631,199,662,228,677,258,684,290,680,287,672,260,657,231,628,203,596,184"/>
+<area shape="rect" id="Node000011" href="$gpio__2026_8h.html" title="Interfaz publica del driver GPIO para ESP32." alt="" coords="436,229,528,256"/>
+<area shape="poly" id="edge14_Node000009_Node000011" title=" " alt="" coords="554,181,510,221,507,217,549,183"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="462,256,386,299,384,294,456,257"/>
+<area shape="poly" id="edge18_Node000011_Node000004" title=" " alt="" coords="529,251,540,253,792,306,787,307,539,259,528,256"/>
+<area shape="poly" id="edge15_Node000011_Node000010" title=" " alt="" coords="518,254,638,298,632,298,517,259"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="494,304,572,331"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="492,254,518,292,513,290,490,259"/>
+<area shape="poly" id="edge21_Node000013_Node000003" title=" " alt="" coords="774,100,657,122,586,137,515,157,426,180,392,197,377,211,360,231,349,259,347,290,343,287,344,258,356,228,373,207,390,192,425,175,513,152,584,132,656,116,779,99"/>
+<area shape="poly" id="edge20_Node000013_Node000004" title=" " alt="" coords="845,105,875,125,908,152,939,187,959,228,963,243,959,257,944,275,926,289,884,308,883,303,923,285,941,271,954,255,958,243,954,230,934,190,905,156,872,129,844,110"/>
+<area shape="poly" id="edge22_Node000013_Node000010" title=" " alt="" coords="825,105,824,142,814,182,793,217,768,248,715,297,713,292,764,245,789,214,809,180,819,141,821,109"/>
+<area shape="rect" id="Node000014" href="$hal__timer_8h.html" title="Capa de abstraccion de hardware para el Timer." alt="" coords="714,155,800,181"/>
+<area shape="poly" id="edge23_Node000013_Node000014" title=" " alt="" coords="813,106,780,145,777,141,808,109"/>
+<area shape="poly" id="edge25_Node000014_Node000003" title=" " alt="" coords="711,174,559,197,480,213,426,232,392,260,365,293,362,289,388,256,424,227,479,208,558,192,716,173"/>
+<area shape="poly" id="edge24_Node000014_Node000004" title=" " alt="" coords="765,180,825,291,820,289,762,184"/>
+<area shape="poly" id="edge26_Node000014_Node000010" title=" " alt="" coords="753,181,699,292,696,288,748,183"/>
+<area shape="rect" id="Node000015" href="$timer__2026_8h.html" title="Interfaz publica del driver Timer para ESP32." alt="" coords="551,229,648,256"/>
+<area shape="poly" id="edge27_Node000014_Node000015" title=" " alt="" coords="732,181,642,225,640,220,727,183"/>
+<area shape="poly" id="edge30_Node000015_Node000003" title=" " alt="" coords="558,256,402,304,400,298,553,257"/>
+<area shape="poly" id="edge31_Node000015_Node000004" title=" " alt="" coords="641,254,793,302,787,302,640,259"/>
+<area shape="poly" id="edge28_Node000015_Node000010" title=" " alt="" coords="615,254,661,295,656,293,613,259"/>
+<area shape="poly" id="edge29_Node000015_Node000012" title=" " alt="" coords="590,255,556,295,553,290,585,258"/>
+</map>

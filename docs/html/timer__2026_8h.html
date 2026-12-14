@@ -1,0 +1,201 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Referencia del archivo components/timer_2026/include/timer_2026.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('timer__2026_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo timer_2026.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interfaz publica del driver Timer para ESP32.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &quot;esp_err.h&quot;</code><br />
+<code>#include &quot;esp_log.h&quot;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
+<code>#include &lt;stdint.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en timer_2026.h:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="timer__2026_8h__incl.svg" width="374" height="128"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="timer__2026_8h__dep__incl.svg" width="502" height="326"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="timer__2026_8h_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumeraciones</h2></td></tr>
+<tr class="memitem:ga6b590c497767aa3d0f4eb2cdc20d9ee8" id="r_ga6b590c497767aa3d0f4eb2cdc20d9ee8"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> { <a class="el" href="group__timer__types.html#gga6b590c497767aa3d0f4eb2cdc20d9ee8a1d3d9445cb6fc00112a01f7767149360">TIMER_0</a> = 0
+, <a class="el" href="group__timer__types.html#gga6b590c497767aa3d0f4eb2cdc20d9ee8a0be6ca9f568d9237d83970c13199f4b5">TIMER_1</a> = 1
+ }</td></tr>
+<tr class="memdesc:ga6b590c497767aa3d0f4eb2cdc20d9ee8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seleccion del temporizador del grupo 0.  <a href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">Más...</a><br /></td></tr>
+<tr class="memitem:ga49c2cceded256fe7e300a23b2939b53c" id="r_ga49c2cceded256fe7e300a23b2939b53c"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> { <a class="el" href="group__timer__types.html#gga49c2cceded256fe7e300a23b2939b53cacb51d8f676865fb676210cc77b4016c8">TIMER_DOWN</a> = 0
+, <a class="el" href="group__timer__types.html#gga49c2cceded256fe7e300a23b2939b53caafc6eeee84ef24d1dd5a192581a6a20d">TIMER_UP</a> = 1
+ }</td></tr>
+<tr class="memdesc:ga49c2cceded256fe7e300a23b2939b53c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Direccion de conteo del temporizador.  <a href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">Más...</a><br /></td></tr>
+<tr class="memitem:ga95aadc824fca3cdaab643df091b6d68e" id="r_ga95aadc824fca3cdaab643df091b6d68e"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> { <a class="el" href="group__timer__types.html#gga95aadc824fca3cdaab643df091b6d68eaa50ad82585be37fe57242e24eaacf216">TIMER_MANUAL</a> = 0
+, <a class="el" href="group__timer__types.html#gga95aadc824fca3cdaab643df091b6d68ea60da16f8b49810ba3203b69de356730b">TIMER_AUTO</a> = 1
+ }</td></tr>
+<tr class="memdesc:ga95aadc824fca3cdaab643df091b6d68e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modo de recarga del temporizador.  <a href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">Más...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:gac6020b2e848578ef76510d6a48851899" id="r_gac6020b2e848578ef76510d6a48851899"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#gac6020b2e848578ef76510d6a48851899">timer_init</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint32_t divider, <a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> direction, <a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> reload)</td></tr>
+<tr class="memdesc:gac6020b2e848578ef76510d6a48851899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa y configura el temporizador.  <br /></td></tr>
+<tr class="memitem:ga0fcdb3ad9428b5ac7130154f7387cc5b" id="r_ga0fcdb3ad9428b5ac7130154f7387cc5b"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#ga0fcdb3ad9428b5ac7130154f7387cc5b">timer_start</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga0fcdb3ad9428b5ac7130154f7387cc5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:ga052c969afc29646ff1b99724bbf2c3f4" id="r_ga052c969afc29646ff1b99724bbf2c3f4"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#ga052c969afc29646ff1b99724bbf2c3f4">timer_stop</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga052c969afc29646ff1b99724bbf2c3f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detiene el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:ga6e38a1b66d02468ec15fe5ef7aa51b41" id="r_ga6e38a1b66d02468ec15fe5ef7aa51b41"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#ga6e38a1b66d02468ec15fe5ef7aa51b41">timer_reset</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga6e38a1b66d02468ec15fe5ef7aa51b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinicia el valor del contador a cero.  <br /></td></tr>
+<tr class="memitem:ga8829f0ee64f37b4e13058bf4d3c1ccba" id="r_ga8829f0ee64f37b4e13058bf4d3c1ccba"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#ga8829f0ee64f37b4e13058bf4d3c1ccba">timer_read</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t *value)</td></tr>
+<tr class="memdesc:ga8829f0ee64f37b4e13058bf4d3c1ccba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene el valor actual del contador.  <br /></td></tr>
+<tr class="memitem:ga6018d16a6b7e70fe633b546dec9b9a57" id="r_ga6018d16a6b7e70fe633b546dec9b9a57"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#ga6018d16a6b7e70fe633b546dec9b9a57">timer_set_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t value)</td></tr>
+<tr class="memdesc:ga6018d16a6b7e70fe633b546dec9b9a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura y habilita una alarma.  <br /></td></tr>
+<tr class="memitem:gac01c59b0e5e4fabd02e018fe2647647f" id="r_gac01c59b0e5e4fabd02e018fe2647647f"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#gac01c59b0e5e4fabd02e018fe2647647f">timer_alarm_status</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, bool *state)</td></tr>
+<tr class="memdesc:gac01c59b0e5e4fabd02e018fe2647647f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta el estado de la alarma.  <br /></td></tr>
+<tr class="memitem:gac7ab3301044f26ee177fd9ccf7e5b4cf" id="r_gac7ab3301044f26ee177fd9ccf7e5b4cf"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="group__timer__functions.html#gac7ab3301044f26ee177fd9ccf7e5b4cf">timer_clear_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:gac7ab3301044f26ee177fd9ccf7e5b4cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limpia el evento pendiente y rearma la alarma.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Interfaz publica del driver Timer para ESP32. </p>
+<p>Contiene las enumeraciones y los prototipos de funciones para configurar, controlar y consultar los temporizadores T0 y T1 del grupo 0.</p>
+<dl class="section author"><dt>Autor</dt><dd>Leonardo Marquez </dd></dl>
+<dl class="section version"><dt>Versión</dt><dd>1.0</dd></dl>
+<dl class="section note"><dt>Nota</dt><dd>Tarjeta de desarrollo: PANTHER48. </dd>
+<dd>
+Entorno: ESP-IDF v5.3.1.</dd></dl>
+<dl class="section see"><dt>Ver también</dt><dd><a class="el" href="timer__config__2026_8h.html" title="Definicion de registros y macros del Timer del ESP32.">timer_config_2026.h</a> </dd>
+<dd>
+<a class="el" href="timer__2026_8c.html" title="Implementacion del driver Timer para ESP32.">timer_2026.c</a> </dd></dl>
+
+<p class="definition">Definición en el archivo <a class="el" href="timer__2026_8h_source.html">timer_2026.h</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_612cb86f3b2f4f4856855633b766d1f0.html">timer_2026</a></li><li class="navelem"><a href="dir_b04a3b707c71c12c719300af41643e15.html">include</a></li><li class="navelem"><a href="timer__2026_8h.html">timer_2026.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

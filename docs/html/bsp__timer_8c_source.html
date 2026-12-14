@@ -1,0 +1,323 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Archivo de código fuente components/bsp/bsp_timer.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('bsp__timer_8c_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">bsp_timer.c</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="bsp__timer_8c.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;stddef.h&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="bsp__timer_8h.html">bsp_timer.h</a>&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">   24</a></span><span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_struct" href="structhal__timer__t.html">hal_timer_t</a> *<a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a> = &amp;<a class="code hl_variable" href="hal__timer_8c.html#a4e3d25e075f1d61647d84d5a7a6e99db">HAL_TIMER</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#aefd1dfd5cd6b042d5ff228a3a28ad4a4">   33</a></span><a class="code hl_struct" href="structbsp__timer__config__t.html">bsp_timer_config_t</a> <a class="code hl_variable" href="bsp__timer_8c.html#aefd1dfd5cd6b042d5ff228a3a28ad4a4">timer_aplicacion</a> = {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    .num = <a class="code hl_define" href="bsp__timer_8h.html#a579b7104d2d93449b63b2212c21329a9">BSP_TIMER_APP</a>,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    .divider = <a class="code hl_define" href="bsp__timer_8h.html#af0f1a2fdb05618bb33a304b8dad71b28">BSP_TIMER_DIVIDER</a>,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    .direction = <a class="code hl_enumvalue" href="group__timer__types.html#gga49c2cceded256fe7e300a23b2939b53caafc6eeee84ef24d1dd5a192581a6a20d">TIMER_UP</a>,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    .reload = <a class="code hl_enumvalue" href="group__timer__types.html#gga95aadc824fca3cdaab643df091b6d68ea60da16f8b49810ba3203b69de356730b">TIMER_AUTO</a>,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    .alarm_value = 1000000ULL</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>};</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">              INICIALIZACION DEL TEMPORIZADOR</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="foldopen" id="foldopen00051" data-start="{" data-end="}">
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a812d094b144aea088d18affca7f0abe2">   51</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#a812d094b144aea088d18affca7f0abe2">bsp_timer_init</a>(</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structbsp__timer__config__t.html">bsp_timer_config_t</a> *config</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>) {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordflow">if</span> (config == NULL) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keywordflow">return</span> ESP_ERR_INVALID_ARG;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    esp_err_t error = <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a19d802579b5e0aa6a55347ce6b877e31">init</a>(</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a225aa720667f14a40dcf66eb3d06cca7">num</a>,</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a5a463e56d1e25b26140f89f8b96f915a">divider</a>,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a76105687f52d550160bc47ab195cb09b">direction</a>,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a3b603e109555535e49db883d78838034">reload</a></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    );</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordflow">if</span> (error != ESP_OK) {</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    }</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    error = <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">reset</a>(config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a225aa720667f14a40dcf66eb3d06cca7">num</a>);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">if</span> (error != ESP_OK) {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    }</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    error = <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">set_alarm</a>(</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a225aa720667f14a40dcf66eb3d06cca7">num</a>,</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        config-&gt;<a class="code hl_variable" href="structbsp__timer__config__t.html#a288a97930194d3e4f793fa87ed2f911d">alarm_value</a></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    );</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordflow">return</span> error;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment">                  INICIO DEL TEMPORIZADOR</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="foldopen" id="foldopen00091" data-start="{" data-end="}">
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a6755c66abfa18c9fda6866f95d67817e">   91</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#a6755c66abfa18c9fda6866f95d67817e">bsp_timer_start</a>(<a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num) {</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#affa0ae24e12f0c6741a2b248f42a821c">start</a>(num);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">                 DETENCION DEL TEMPORIZADOR</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="}">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#ac679b296dc3c1b82fab448bb4e838625">  100</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#ac679b296dc3c1b82fab448bb4e838625">bsp_timer_stop</a>(<a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num) {</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a32ed3b0bbcef6c849f085e1a9921010b">stop</a>(num);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>}</div>
+</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="comment">                  REINICIO DEL CONTADOR</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#ad490a7f128d065a2112a6dd0a90aa0ec">  109</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#ad490a7f128d065a2112a6dd0a90aa0ec">bsp_timer_reset</a>(<a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num) {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">reset</a>(num);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>}</div>
+</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">                    LECTURA DEL CONTADOR</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="foldopen" id="foldopen00118" data-start="{" data-end="}">
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a4c151177a12417ec9cb4ff5bc3a8c1f1">  118</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#a4c151177a12417ec9cb4ff5bc3a8c1f1">bsp_timer_read</a>(</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    uint64_t *value</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>) {</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e">read</a>(num, value);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>}</div>
+</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment">                  CONFIGURACION DE ALARMA</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a1abbd72bc8ec05b5141854b7c1ea5343">  130</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#a1abbd72bc8ec05b5141854b7c1ea5343">bsp_timer_set_alarm</a>(</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    uint64_t value</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>) {</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">set_alarm</a>(num, value);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>}</div>
+</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="comment">                    ESTADO DE LA ALARMA</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
+<div class="foldopen" id="foldopen00142" data-start="{" data-end="}">
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#ab084ac431a2d47e48fa449661bf844ac">  142</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#ab084ac431a2d47e48fa449661bf844ac">bsp_timer_alarm_status</a>(</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <span class="keywordtype">bool</span> *state</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>) {</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a162cb704707f7e327edaab8b2c0a27f0">alarm_status</a>(num, state);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>}</div>
+</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span> </div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="comment">                   LIMPIEZA DE LA ALARMA</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
+<div class="foldopen" id="foldopen00154" data-start="{" data-end="}">
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#a93eb4137ca7570f27a7f45234ab38348">  154</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#a93eb4137ca7570f27a7f45234ab38348">bsp_timer_clear_alarm</a>(</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>) {</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a>-&gt;<a class="code hl_variable" href="structhal__timer__t.html#a25b3b7bf4d5a7ea209825d6a314ad76b">clear_alarm</a>(num);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>}</div>
+</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span> </div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span><span class="comment">/************************************************************</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span><span class="comment">              INICIALIZACION TIMER DE LA TARJETA</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment"> ************************************************************/</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span> </div>
+<div class="foldopen" id="foldopen00165" data-start="{" data-end="}">
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="bsp__timer_8c.html#ab1a626868b5f8d5c92548998d8f489db">  165</a></span>esp_err_t <a class="code hl_function" href="bsp__timer_8c.html#ab1a626868b5f8d5c92548998d8f489db">bsp_timer_board</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="bsp__timer_8c.html#a812d094b144aea088d18affca7f0abe2">bsp_timer_init</a>(&amp;<a class="code hl_variable" href="bsp__timer_8c.html#aefd1dfd5cd6b042d5ff228a3a28ad4a4">timer_aplicacion</a>);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>}</div>
+</div>
+<div class="ttc" id="absp__timer_8c_html_a1abbd72bc8ec05b5141854b7c1ea5343"><div class="ttname"><a href="bsp__timer_8c.html#a1abbd72bc8ec05b5141854b7c1ea5343">bsp_timer_set_alarm</a></div><div class="ttdeci">esp_err_t bsp_timer_set_alarm(timer_num_e_t num, uint64_t value)</div><div class="ttdoc">Configura el valor de alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00130">bsp_timer.c:130</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_a4c151177a12417ec9cb4ff5bc3a8c1f1"><div class="ttname"><a href="bsp__timer_8c.html#a4c151177a12417ec9cb4ff5bc3a8c1f1">bsp_timer_read</a></div><div class="ttdeci">esp_err_t bsp_timer_read(timer_num_e_t num, uint64_t *value)</div><div class="ttdoc">Lee el valor actual del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00118">bsp_timer.c:118</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_a6755c66abfa18c9fda6866f95d67817e"><div class="ttname"><a href="bsp__timer_8c.html#a6755c66abfa18c9fda6866f95d67817e">bsp_timer_start</a></div><div class="ttdeci">esp_err_t bsp_timer_start(timer_num_e_t num)</div><div class="ttdoc">Inicia el temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00091">bsp_timer.c:91</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_a812d094b144aea088d18affca7f0abe2"><div class="ttname"><a href="bsp__timer_8c.html#a812d094b144aea088d18affca7f0abe2">bsp_timer_init</a></div><div class="ttdeci">esp_err_t bsp_timer_init(const bsp_timer_config_t *config)</div><div class="ttdoc">Inicializa un temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00051">bsp_timer.c:51</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_a8ad66b54ce3c7b6d6069bea9a0ddc42e"><div class="ttname"><a href="bsp__timer_8c.html#a8ad66b54ce3c7b6d6069bea9a0ddc42e">timer</a></div><div class="ttdeci">static const hal_timer_t * timer</div><div class="ttdoc">Puntero a la interfaz HAL Timer.</div><div class="ttdef"><b>Definición</b> <a href="#l00024">bsp_timer.c:24</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_a93eb4137ca7570f27a7f45234ab38348"><div class="ttname"><a href="bsp__timer_8c.html#a93eb4137ca7570f27a7f45234ab38348">bsp_timer_clear_alarm</a></div><div class="ttdeci">esp_err_t bsp_timer_clear_alarm(timer_num_e_t num)</div><div class="ttdoc">Limpia y rearma la alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00154">bsp_timer.c:154</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_ab084ac431a2d47e48fa449661bf844ac"><div class="ttname"><a href="bsp__timer_8c.html#ab084ac431a2d47e48fa449661bf844ac">bsp_timer_alarm_status</a></div><div class="ttdeci">esp_err_t bsp_timer_alarm_status(timer_num_e_t num, bool *state)</div><div class="ttdoc">Consulta si existe una alarma pendiente.</div><div class="ttdef"><b>Definición</b> <a href="#l00142">bsp_timer.c:142</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_ab1a626868b5f8d5c92548998d8f489db"><div class="ttname"><a href="bsp__timer_8c.html#ab1a626868b5f8d5c92548998d8f489db">bsp_timer_board</a></div><div class="ttdeci">esp_err_t bsp_timer_board(void)</div><div class="ttdoc">Inicializa el temporizador de la tarjeta.</div><div class="ttdef"><b>Definición</b> <a href="#l00165">bsp_timer.c:165</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_ac679b296dc3c1b82fab448bb4e838625"><div class="ttname"><a href="bsp__timer_8c.html#ac679b296dc3c1b82fab448bb4e838625">bsp_timer_stop</a></div><div class="ttdeci">esp_err_t bsp_timer_stop(timer_num_e_t num)</div><div class="ttdoc">Detiene el temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00100">bsp_timer.c:100</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_ad490a7f128d065a2112a6dd0a90aa0ec"><div class="ttname"><a href="bsp__timer_8c.html#ad490a7f128d065a2112a6dd0a90aa0ec">bsp_timer_reset</a></div><div class="ttdeci">esp_err_t bsp_timer_reset(timer_num_e_t num)</div><div class="ttdoc">Reinicia el contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00109">bsp_timer.c:109</a></div></div>
+<div class="ttc" id="absp__timer_8c_html_aefd1dfd5cd6b042d5ff228a3a28ad4a4"><div class="ttname"><a href="bsp__timer_8c.html#aefd1dfd5cd6b042d5ff228a3a28ad4a4">timer_aplicacion</a></div><div class="ttdeci">bsp_timer_config_t timer_aplicacion</div><div class="ttdoc">Configuracion predeterminada del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00033">bsp_timer.c:33</a></div></div>
+<div class="ttc" id="absp__timer_8h_html"><div class="ttname"><a href="bsp__timer_8h.html">bsp_timer.h</a></div><div class="ttdoc">Interfaz BSP para los temporizadores de la tarjeta.</div></div>
+<div class="ttc" id="absp__timer_8h_html_a579b7104d2d93449b63b2212c21329a9"><div class="ttname"><a href="bsp__timer_8h.html#a579b7104d2d93449b63b2212c21329a9">BSP_TIMER_APP</a></div><div class="ttdeci">#define BSP_TIMER_APP</div><div class="ttdoc">Temporizador seleccionado para la aplicacion.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00044">bsp_timer.h:44</a></div></div>
+<div class="ttc" id="absp__timer_8h_html_af0f1a2fdb05618bb33a304b8dad71b28"><div class="ttname"><a href="bsp__timer_8h.html#af0f1a2fdb05618bb33a304b8dad71b28">BSP_TIMER_DIVIDER</a></div><div class="ttdeci">#define BSP_TIMER_DIVIDER</div><div class="ttdoc">Divisor para obtener una frecuencia de 1 MHz.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00034">bsp_timer.h:34</a></div></div>
+<div class="ttc" id="agroup__timer__types_html_ga6b590c497767aa3d0f4eb2cdc20d9ee8"><div class="ttname"><a href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></div><div class="ttdeci">timer_num_e_t</div><div class="ttdoc">Seleccion del temporizador del grupo 0.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00040">timer_2026.h:40</a></div></div>
+<div class="ttc" id="agroup__timer__types_html_gga49c2cceded256fe7e300a23b2939b53caafc6eeee84ef24d1dd5a192581a6a20d"><div class="ttname"><a href="group__timer__types.html#gga49c2cceded256fe7e300a23b2939b53caafc6eeee84ef24d1dd5a192581a6a20d">TIMER_UP</a></div><div class="ttdeci">@ TIMER_UP</div><div class="ttdoc">Conteo ascendente.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00050">timer_2026.h:50</a></div></div>
+<div class="ttc" id="agroup__timer__types_html_gga95aadc824fca3cdaab643df091b6d68ea60da16f8b49810ba3203b69de356730b"><div class="ttname"><a href="group__timer__types.html#gga95aadc824fca3cdaab643df091b6d68ea60da16f8b49810ba3203b69de356730b">TIMER_AUTO</a></div><div class="ttdeci">@ TIMER_AUTO</div><div class="ttdoc">Con recarga automatica.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00058">timer_2026.h:58</a></div></div>
+<div class="ttc" id="ahal__timer_8c_html_a4e3d25e075f1d61647d84d5a7a6e99db"><div class="ttname"><a href="hal__timer_8c.html#a4e3d25e075f1d61647d84d5a7a6e99db">HAL_TIMER</a></div><div class="ttdeci">const hal_timer_t HAL_TIMER</div><div class="ttdoc">Tabla de funciones de la HAL Timer.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8c_source.html#l00028">hal_timer.c:28</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html"><div class="ttname"><a href="structbsp__timer__config__t.html">bsp_timer_config_t</a></div><div class="ttdoc">Estructura de configuracion del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00049">bsp_timer.h:49</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html_a225aa720667f14a40dcf66eb3d06cca7"><div class="ttname"><a href="structbsp__timer__config__t.html#a225aa720667f14a40dcf66eb3d06cca7">bsp_timer_config_t::num</a></div><div class="ttdeci">timer_num_e_t num</div><div class="ttdoc">Temporizador seleccionado.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00051">bsp_timer.h:51</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html_a288a97930194d3e4f793fa87ed2f911d"><div class="ttname"><a href="structbsp__timer__config__t.html#a288a97930194d3e4f793fa87ed2f911d">bsp_timer_config_t::alarm_value</a></div><div class="ttdeci">uint64_t alarm_value</div><div class="ttdoc">Valor de alarma en ticks.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00059">bsp_timer.h:59</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html_a3b603e109555535e49db883d78838034"><div class="ttname"><a href="structbsp__timer__config__t.html#a3b603e109555535e49db883d78838034">bsp_timer_config_t::reload</a></div><div class="ttdeci">timer_reload_e_t reload</div><div class="ttdoc">Modo de recarga.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00057">bsp_timer.h:57</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html_a5a463e56d1e25b26140f89f8b96f915a"><div class="ttname"><a href="structbsp__timer__config__t.html#a5a463e56d1e25b26140f89f8b96f915a">bsp_timer_config_t::divider</a></div><div class="ttdeci">uint32_t divider</div><div class="ttdoc">Divisor de frecuencia.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00053">bsp_timer.h:53</a></div></div>
+<div class="ttc" id="astructbsp__timer__config__t_html_a76105687f52d550160bc47ab195cb09b"><div class="ttname"><a href="structbsp__timer__config__t.html#a76105687f52d550160bc47ab195cb09b">bsp_timer_config_t::direction</a></div><div class="ttdeci">timer_direction_e_t direction</div><div class="ttdoc">Direccion de conteo.</div><div class="ttdef"><b>Definición</b> <a href="bsp__timer_8h_source.html#l00055">bsp_timer.h:55</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html"><div class="ttname"><a href="structhal__timer__t.html">hal_timer_t</a></div><div class="ttdoc">Interfaz de abstraccion del Timer.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00036">hal_timer.h:36</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a093dfdbf534a4b943aa9c53b62d197ae"><div class="ttname"><a href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">hal_timer_t::set_alarm</a></div><div class="ttdeci">esp_err_t(*) set_alarm(timer_num_e_t num, uint64_t value)</div><div class="ttdoc">Configura y habilita una alarma.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00107">hal_timer.h:107</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a162cb704707f7e327edaab8b2c0a27f0"><div class="ttname"><a href="structhal__timer__t.html#a162cb704707f7e327edaab8b2c0a27f0">hal_timer_t::alarm_status</a></div><div class="ttdeci">esp_err_t(*) alarm_status(timer_num_e_t num, bool *state)</div><div class="ttdoc">Consulta el estado de una alarma.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00122">hal_timer.h:122</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a19d802579b5e0aa6a55347ce6b877e31"><div class="ttname"><a href="structhal__timer__t.html#a19d802579b5e0aa6a55347ce6b877e31">hal_timer_t::init</a></div><div class="ttdeci">esp_err_t(*) init(timer_num_e_t num, uint32_t divider, timer_direction_e_t direction, timer_reload_e_t reload)</div><div class="ttdoc">Inicializa y configura un temporizador.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00048">hal_timer.h:48</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a25b3b7bf4d5a7ea209825d6a314ad76b"><div class="ttname"><a href="structhal__timer__t.html#a25b3b7bf4d5a7ea209825d6a314ad76b">hal_timer_t::clear_alarm</a></div><div class="ttdeci">esp_err_t(*) clear_alarm(timer_num_e_t num)</div><div class="ttdoc">Limpia y rearma una alarma.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00133">hal_timer.h:133</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a32ed3b0bbcef6c849f085e1a9921010b"><div class="ttname"><a href="structhal__timer__t.html#a32ed3b0bbcef6c849f085e1a9921010b">hal_timer_t::stop</a></div><div class="ttdeci">esp_err_t(*) stop(timer_num_e_t num)</div><div class="ttdoc">Detiene el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00071">hal_timer.h:71</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a9583242e3400e555af5386e9eb502f9e"><div class="ttname"><a href="structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e">hal_timer_t::read</a></div><div class="ttdeci">esp_err_t(*) read(timer_num_e_t num, uint64_t *value)</div><div class="ttdoc">Lee el valor actual del contador.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00094">hal_timer.h:94</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_abf90017920e7e9576b2a354034f41d5a"><div class="ttname"><a href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">hal_timer_t::reset</a></div><div class="ttdeci">esp_err_t(*) reset(timer_num_e_t num)</div><div class="ttdoc">Reinicia el contador a cero.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00081">hal_timer.h:81</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_affa0ae24e12f0c6741a2b248f42a821c"><div class="ttname"><a href="structhal__timer__t.html#affa0ae24e12f0c6741a2b248f42a821c">hal_timer_t::start</a></div><div class="ttdeci">esp_err_t(*) start(timer_num_e_t num)</div><div class="ttdoc">Inicia el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8h_source.html#l00061">hal_timer.h:61</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_786e6049e0af68efffb472b00dfc436a.html">bsp</a></li><li class="navelem"><a href="bsp__timer_8c.html">bsp_timer.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

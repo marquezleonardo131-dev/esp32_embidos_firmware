@@ -1,0 +1,777 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Funciones del Timer</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__timer__functions.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Funciones del Timer </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Interfaz publica para el control del temporizador.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:gac6020b2e848578ef76510d6a48851899" id="r_gac6020b2e848578ef76510d6a48851899"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#gac6020b2e848578ef76510d6a48851899">timer_init</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint32_t divider, <a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> direction, <a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> reload)</td></tr>
+<tr class="memdesc:gac6020b2e848578ef76510d6a48851899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa y configura el temporizador.  <br /></td></tr>
+<tr class="memitem:ga0fcdb3ad9428b5ac7130154f7387cc5b" id="r_ga0fcdb3ad9428b5ac7130154f7387cc5b"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#ga0fcdb3ad9428b5ac7130154f7387cc5b">timer_start</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga0fcdb3ad9428b5ac7130154f7387cc5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:ga052c969afc29646ff1b99724bbf2c3f4" id="r_ga052c969afc29646ff1b99724bbf2c3f4"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#ga052c969afc29646ff1b99724bbf2c3f4">timer_stop</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga052c969afc29646ff1b99724bbf2c3f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detiene el contador del temporizador.  <br /></td></tr>
+<tr class="memitem:ga6e38a1b66d02468ec15fe5ef7aa51b41" id="r_ga6e38a1b66d02468ec15fe5ef7aa51b41"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#ga6e38a1b66d02468ec15fe5ef7aa51b41">timer_reset</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:ga6e38a1b66d02468ec15fe5ef7aa51b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reinicia el valor del contador a cero.  <br /></td></tr>
+<tr class="memitem:ga8829f0ee64f37b4e13058bf4d3c1ccba" id="r_ga8829f0ee64f37b4e13058bf4d3c1ccba"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#ga8829f0ee64f37b4e13058bf4d3c1ccba">timer_read</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t *value)</td></tr>
+<tr class="memdesc:ga8829f0ee64f37b4e13058bf4d3c1ccba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtiene el valor actual del contador.  <br /></td></tr>
+<tr class="memitem:ga6018d16a6b7e70fe633b546dec9b9a57" id="r_ga6018d16a6b7e70fe633b546dec9b9a57"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#ga6018d16a6b7e70fe633b546dec9b9a57">timer_set_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, uint64_t value)</td></tr>
+<tr class="memdesc:ga6018d16a6b7e70fe633b546dec9b9a57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura y habilita una alarma.  <br /></td></tr>
+<tr class="memitem:gac01c59b0e5e4fabd02e018fe2647647f" id="r_gac01c59b0e5e4fabd02e018fe2647647f"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#gac01c59b0e5e4fabd02e018fe2647647f">timer_alarm_status</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num, bool *state)</td></tr>
+<tr class="memdesc:gac01c59b0e5e4fabd02e018fe2647647f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta el estado de la alarma.  <br /></td></tr>
+<tr class="memitem:gac7ab3301044f26ee177fd9ccf7e5b4cf" id="r_gac7ab3301044f26ee177fd9ccf7e5b4cf"><td class="memItemLeft">esp_err_t&#160;</td><td class="memItemRight"><a class="el" href="#gac7ab3301044f26ee177fd9ccf7e5b4cf">timer_clear_alarm</a> (<a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num)</td></tr>
+<tr class="memdesc:gac7ab3301044f26ee177fd9ccf7e5b4cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limpia el evento pendiente y rearma la alarma.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Interfaz publica para el control del temporizador. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="gac01c59b0e5e4fabd02e018fe2647647f" name="gac01c59b0e5e4fabd02e018fe2647647f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac01c59b0e5e4fabd02e018fe2647647f">&#9670;&#160;</a></span>timer_alarm_status()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_alarm_status </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>state</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Consulta el estado de la alarma. </p>
+<p>Consulta el estado de la alarma.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">state</td><td>Estado de la alarma. true si existe un evento pendiente, false en caso contrario.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Consulta exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Nota</dt><dd>La consulta se realiza mediante polling.</dd></dl>
+<p>Consulta el estado de la alarma.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">state</td><td>Estado de la alarma. true si existe un evento pendiente, false en caso contrario.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Consulta exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Nota</dt><dd>La consulta se realiza mediante polling.</dd></dl>
+<p>Consulta el estado de la alarma.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00324">324</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00088">ptr_timg_int_raw</a>, <a class="el" href="timer__config__2026_8h_source.html#l00130">TIMER0_INT</a>, <a class="el" href="timer__config__2026_8h_source.html#l00131">TIMER1_INT</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__2026_8c_source.html#l00324">timer_alarm_status()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00324">timer_alarm_status()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac01c59b0e5e4fabd02e018fe2647647f_cgraph.svg" width="276" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac01c59b0e5e4fabd02e018fe2647647f_icgraph.svg" width="143" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="gac7ab3301044f26ee177fd9ccf7e5b4cf" name="gac7ab3301044f26ee177fd9ccf7e5b4cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac7ab3301044f26ee177fd9ccf7e5b4cf">&#9670;&#160;</a></span>timer_clear_alarm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_clear_alarm </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Limpia el evento pendiente y rearma la alarma. </p>
+<p>Limpia el evento pendiente y rearma la alarma.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Limpia el evento pendiente y rearma la alarma.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Limpia el evento pendiente y rearma la alarma.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00357">357</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00090">ptr_timg_int_clr</a>, <a class="el" href="timer__config__2026_8h_source.html#l00037">ptr_timg_t0config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00062">ptr_timg_t1config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00130">TIMER0_INT</a>, <a class="el" href="timer__config__2026_8h_source.html#l00131">TIMER1_INT</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__config__2026_8h_source.html#l00116">TIMER_ALARM_EN</a>, <a class="el" href="timer__2026_8c_source.html#l00357">timer_clear_alarm()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00357">timer_clear_alarm()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac7ab3301044f26ee177fd9ccf7e5b4cf_cgraph.svg" width="268" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac7ab3301044f26ee177fd9ccf7e5b4cf_icgraph.svg" width="135" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="gac6020b2e848578ef76510d6a48851899" name="gac6020b2e848578ef76510d6a48851899"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac6020b2e848578ef76510d6a48851899">&#9670;&#160;</a></span>timer_init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_init </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>divider</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a></td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a></td>          <td class="paramname"><span class="paramname"><em>reload</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inicializa y configura el temporizador. </p>
+<p>Inicializa y configura el temporizador.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">divider</td><td>Divisor de frecuencia (2 a 65536). </td></tr>
+    <tr><td class="paramname">direction</td><td>Direccion de conteo. </td></tr>
+    <tr><td class="paramname">reload</td><td>Modo de recarga.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Configuracion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Nota</dt><dd>El temporizador permanece detenido hasta llamar a <a class="el" href="#ga0fcdb3ad9428b5ac7130154f7387cc5b" title="Inicia el contador del temporizador.">timer_start()</a>.</dd></dl>
+<p>Inicializa y configura el temporizador.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">divider</td><td>Divisor de frecuencia (2 a 65536). </td></tr>
+    <tr><td class="paramname">direction</td><td>Direccion de conteo. </td></tr>
+    <tr><td class="paramname">reload</td><td>Modo de recarga.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Configuracion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Nota</dt><dd>El temporizador permanece detenido hasta llamar a <a class="el" href="#ga0fcdb3ad9428b5ac7130154f7387cc5b" title="Inicia el contador del temporizador.">timer_start()</a>.</dd></dl>
+<p>Inicializa y configura el temporizador.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00068">68</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00209">IS_DIVIDER</a>, <a class="el" href="timer__config__2026_8h_source.html#l00090">ptr_timg_int_clr</a>, <a class="el" href="timer__config__2026_8h_source.html#l00087">ptr_timg_int_ena</a>, <a class="el" href="timer__config__2026_8h_source.html#l00037">ptr_timg_t0config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00062">ptr_timg_t1config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00130">TIMER0_INT</a>, <a class="el" href="timer__config__2026_8h_source.html#l00131">TIMER1_INT</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__2026_8h_source.html#l00058">TIMER_AUTO</a>, <a class="el" href="timer__config__2026_8h_source.html#l00109">TIMER_AUTORELOAD</a>, <a class="el" href="timer__config__2026_8h_source.html#l00112">TIMER_DIVIDER_MASK</a>, <a class="el" href="timer__config__2026_8h_source.html#l00111">TIMER_DIVIDER_SHIFT</a>, <a class="el" href="timer__2026_8h_source.html#l00049">TIMER_DOWN</a>, <a class="el" href="timer__config__2026_8h_source.html#l00108">TIMER_INCREASE</a>, <a class="el" href="timer__2026_8c_source.html#l00068">timer_init()</a>, <a class="el" href="timer__config__2026_8h_source.html#l00115">TIMER_LEVEL_INT_EN</a>, <a class="el" href="timer__2026_8h_source.html#l00057">TIMER_MANUAL</a>, <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a>, <a class="el" href="timer__2026_8h_source.html#l00050">TIMER_UP</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00068">timer_init()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac6020b2e848578ef76510d6a48851899_cgraph.svg" width="352" height="87"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_gac6020b2e848578ef76510d6a48851899_icgraph.svg" width="86" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ga8829f0ee64f37b4e13058bf4d3c1ccba" name="ga8829f0ee64f37b4e13058bf4d3c1ccba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8829f0ee64f37b4e13058bf4d3c1ccba">&#9670;&#160;</a></span>timer_read()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_read </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Obtiene el valor actual del contador. </p>
+<p>Obtiene el valor actual del contador.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">value</td><td>Puntero donde se almacena el valor del contador de 64 bits.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Lectura exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Obtiene el valor actual del contador.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">value</td><td>Puntero donde se almacena el valor del contador de 64 bits.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Lectura exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Parametro invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Obtiene el valor actual del contador.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00226">226</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00039">ptr_timg_t0hi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00038">ptr_timg_t0lo</a>, <a class="el" href="timer__config__2026_8h_source.html#l00040">ptr_timg_t0update</a>, <a class="el" href="timer__config__2026_8h_source.html#l00064">ptr_timg_t1hi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00063">ptr_timg_t1lo</a>, <a class="el" href="timer__config__2026_8h_source.html#l00065">ptr_timg_t1update</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__2026_8c_source.html#l00226">timer_read()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00226">timer_read()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga8829f0ee64f37b4e13058bf4d3c1ccba_cgraph.svg" width="226" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga8829f0ee64f37b4e13058bf4d3c1ccba_icgraph.svg" width="94" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ga6e38a1b66d02468ec15fe5ef7aa51b41" name="ga6e38a1b66d02468ec15fe5ef7aa51b41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6e38a1b66d02468ec15fe5ef7aa51b41">&#9670;&#160;</a></span>timer_reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_reset </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reinicia el valor del contador a cero. </p>
+<p>Reinicia el valor del contador a cero.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Reinicia el valor del contador a cero.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Reinicia el valor del contador a cero.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00194">194</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00045">ptr_timg_t0load</a>, <a class="el" href="timer__config__2026_8h_source.html#l00044">ptr_timg_t0loadhi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00043">ptr_timg_t0loadlo</a>, <a class="el" href="timer__config__2026_8h_source.html#l00070">ptr_timg_t1load</a>, <a class="el" href="timer__config__2026_8h_source.html#l00069">ptr_timg_t1loadhi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00068">ptr_timg_t1loadlo</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00068">timer_init()</a> y <a class="el" href="timer__2026_8c_source.html#l00194">timer_reset()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga6e38a1b66d02468ec15fe5ef7aa51b41_cgraph.svg" width="230" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga6e38a1b66d02468ec15fe5ef7aa51b41_icgraph.svg" width="220" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ga6018d16a6b7e70fe633b546dec9b9a57" name="ga6018d16a6b7e70fe633b546dec9b9a57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6018d16a6b7e70fe633b546dec9b9a57">&#9670;&#160;</a></span>timer_set_alarm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_set_alarm </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Configura y habilita una alarma. </p>
+<p>Configura y habilita una alarma.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">value</td><td>Valor de alarma expresado en ticks.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Configuracion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Configura y habilita una alarma.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado. </td></tr>
+    <tr><td class="paramname">value</td><td>Valor de alarma expresado en ticks.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Configuracion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Configura y habilita una alarma.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00274">274</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00090">ptr_timg_int_clr</a>, <a class="el" href="timer__config__2026_8h_source.html#l00042">ptr_timg_t0alarmhi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00041">ptr_timg_t0alarmlo</a>, <a class="el" href="timer__config__2026_8h_source.html#l00037">ptr_timg_t0config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00067">ptr_timg_t1alarmhi</a>, <a class="el" href="timer__config__2026_8h_source.html#l00066">ptr_timg_t1alarmlo</a>, <a class="el" href="timer__config__2026_8h_source.html#l00062">ptr_timg_t1config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00130">TIMER0_INT</a>, <a class="el" href="timer__config__2026_8h_source.html#l00131">TIMER1_INT</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__config__2026_8h_source.html#l00116">TIMER_ALARM_EN</a>, <a class="el" href="timer__2026_8c_source.html#l00274">timer_set_alarm()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00274">timer_set_alarm()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga6018d16a6b7e70fe633b546dec9b9a57_cgraph.svg" width="258" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga6018d16a6b7e70fe633b546dec9b9a57_icgraph.svg" width="126" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ga0fcdb3ad9428b5ac7130154f7387cc5b" name="ga0fcdb3ad9428b5ac7130154f7387cc5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0fcdb3ad9428b5ac7130154f7387cc5b">&#9670;&#160;</a></span>timer_start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_start </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inicia el contador del temporizador. </p>
+<p>Inicia el contador del temporizador.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Inicia el contador del temporizador.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Inicia el contador del temporizador.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00156">156</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00037">ptr_timg_t0config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00062">ptr_timg_t1config</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__config__2026_8h_source.html#l00107">TIMER_EN</a>, <a class="el" href="timer__2026_8c_source.html#l00156">timer_start()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00156">timer_start()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga0fcdb3ad9428b5ac7130154f7387cc5b_cgraph.svg" width="227" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga0fcdb3ad9428b5ac7130154f7387cc5b_icgraph.svg" width="95" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ga052c969afc29646ff1b99724bbf2c3f4" name="ga052c969afc29646ff1b99724bbf2c3f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga052c969afc29646ff1b99724bbf2c3f4">&#9670;&#160;</a></span>timer_stop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">esp_err_t timer_stop </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></td>          <td class="paramname"><span class="paramname"><em>num</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Detiene el contador del temporizador. </p>
+<p>Detiene el contador del temporizador.   </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Detiene el contador del temporizador.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">num</td><td>Temporizador seleccionado.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Valores devueltos</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">ESP_OK</td><td>Operacion exitosa. </td></tr>
+    <tr><td class="paramname">ESP_ERR_INVALID_ARG</td><td>Temporizador invalido.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Detiene el contador del temporizador.</p>
+
+<p class="definition">Definición en la línea <a class="el" href="timer__2026_8c_source.html#l00174">174</a> del archivo <a class="el" href="timer__2026_8c_source.html">timer_2026.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="timer__config__2026_8h_source.html#l00037">ptr_timg_t0config</a>, <a class="el" href="timer__config__2026_8h_source.html#l00062">ptr_timg_t1config</a>, <a class="el" href="timer__2026_8h_source.html#l00041">TIMER_0</a>, <a class="el" href="timer__config__2026_8h_source.html#l00107">TIMER_EN</a>, <a class="el" href="timer__2026_8c_source.html#l00174">timer_stop()</a> y <a class="el" href="timer__2026_8c_source.html#l00049">valid_timer()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="timer__2026_8c_source.html#l00174">timer_stop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga052c969afc29646ff1b99724bbf2c3f4_cgraph.svg" width="226" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="group__timer__functions_ga052c969afc29646ff1b99724bbf2c3f4_icgraph.svg" width="94" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

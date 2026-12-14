@@ -1,0 +1,28 @@
+<map id="bsp_timer_start" name="bsp_timer_start">
+<area shape="rect" id="Node000001" title="Inicia el temporizador." alt="" coords="844,117,955,144"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="929,102,920,98,900,96,881,98,871,103,869,108,874,118,869,116,863,109,867,99,880,93,900,91,921,93,934,103"/>
+<area shape="rect" id="Node000002" href="$main_8c.html#a6e0af8f13f978077ee9528758b539611" title="Configura el periodo completo del LED indicador." alt="" coords="645,117,796,144"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="826,131,796,133,796,128,831,130"/>
+<area shape="poly" id="edge18_Node000002_Node000002" title=" " alt="" coords="749,102,740,98,720,96,702,98,692,103,689,108,694,118,689,116,684,109,688,99,700,93,720,91,742,93,755,103"/>
+<area shape="rect" id="Node000003" href="$main_8c.html#a1b9c595ea3404a5ad1cf674e46bb6cf2" title="Ejecuta las acciones de entrada de cada estado." alt="" coords="483,117,597,144"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="626,131,597,133,597,128,632,130"/>
+<area shape="poly" id="edge6_Node000003_Node000003" title=" " alt="" coords="563,102,556,98,540,96,525,98,518,102,516,108,520,118,515,116,511,109,514,99,524,93,540,91,558,93,568,103"/>
+<area shape="rect" id="Node000004" href="$main_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70" title="Inicializa los recursos y ejecuta la aplicacion." alt="" coords="358,29,435,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="501,109,420,59,421,54,507,109"/>
+<area shape="rect" id="Node000005" href="$main_8c.html#aadfa553b2152bcf48cfc1f86a14938f9" title="Cambia el estado despues de una pulsacion de 3 s." alt="" coords="164,80,310,107"/>
+<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="465,123,310,105,310,100,470,121"/>
+<area shape="rect" id="Node000008" href="$main_8c.html#a0286bc64c9d9e45f0af322fc41921751" title="Procesa los contadores y colores del sistema." alt="" coords="365,155,428,181"/>
+<area shape="poly" id="edge11_Node000003_Node000008" title=" " alt="" coords="474,148,429,162,428,157,469,149"/>
+<area shape="rect" id="Node000009" href="$main_8c.html#af1a9e4f08d93edfb9e51c19e0eda2e4b" title="Inicia RUNNING mediante una pulsacion corta." alt="" coords="203,205,270,232"/>
+<area shape="poly" id="edge17_Node000003_Node000009" title=" " alt="" coords="511,153,476,177,436,196,392,208,348,216,271,221,271,216,347,210,391,203,434,191,473,173,506,154"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="419,14,412,10,397,8,382,10,374,14,373,20,376,30,371,28,367,21,370,11,380,5,397,3,414,5,425,14"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="262,65,254,61,237,59,220,61,212,65,210,71,214,80,209,79,204,71,208,62,219,56,237,53,256,56,268,65"/>
+<area shape="rect" id="Node000006" href="$main_8c.html#a64dc7d2d359e36773f205e64bbcafa5b" title="Detecta pulsaciones cortas y largas con antirrebote." alt="" coords="5,131,116,157"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="171,113,111,133,109,128,175,110"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="89,116,80,112,60,109,42,111,32,116,30,121,35,130,30,131,25,122,29,112,41,106,61,104,82,107,94,115"/>
+<area shape="poly" id="edge12_Node000008_Node000006" title=" " alt="" coords="348,167,116,151,116,145,350,162"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="419,139,412,136,397,133,382,135,374,140,373,146,376,155,371,153,367,146,370,136,380,130,397,128,414,131,425,140"/>
+<area shape="poly" id="edge14_Node000008_Node000009" title=" " alt="" coords="353,182,272,211,270,206,348,183"/>
+<area shape="poly" id="edge15_Node000009_Node000006" title=" " alt="" coords="187,200,93,160,94,155,191,197"/>
+<area shape="poly" id="edge16_Node000009_Node000009" title=" " alt="" coords="262,190,254,186,237,184,220,186,212,191,210,196,214,206,209,204,204,197,208,187,219,181,237,179,256,181,268,191"/>
+</map>

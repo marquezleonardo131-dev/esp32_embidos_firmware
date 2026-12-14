@@ -1,0 +1,7 @@
+<map id="components/gpio_2026/include/gpio_config_2026.h" name="components/gpio_2026/include/gpio_config_2026.h">
+<area shape="rect" id="Node000001" title="Definicion de registros y macros del GPIO del ESP32." alt="" coords="5,5,161,64"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="6,112,70,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,63,53,99,49,97,66,66"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,112,162,139"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,62,118,98,112,98,96,67"/>
+</map>

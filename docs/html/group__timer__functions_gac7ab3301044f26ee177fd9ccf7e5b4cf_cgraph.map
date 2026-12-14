@@ -1,0 +1,7 @@
+<map id="timer_clear_alarm" name="timer_clear_alarm">
+<area shape="rect" id="Node000001" title="Limpia el evento pendiente y rearma la alarma." alt="" coords="5,29,130,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="41,29,36,21,40,11,50,5,68,3,86,5,97,14,92,14,84,10,67,8,52,10,44,14,42,20,46,29"/>
+<area shape="rect" id="Node000002" href="$group__timer__private.html#gadb6725d4ad581e81a437e3f33bc3e45d" title="Verifica si el temporizador seleccionado es valido." alt="" coords="178,29,262,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="130,40,165,42,159,43,130,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="193,28,189,21,192,11,203,5,220,3,238,5,249,15,244,14,236,10,220,8,204,10,196,14,194,20,198,30"/>
+</map>

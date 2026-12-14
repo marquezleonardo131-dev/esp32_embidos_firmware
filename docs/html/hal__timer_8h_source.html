@@ -1,0 +1,198 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Archivo de código fuente components/hal_2026/include/hal_timer.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('hal__timer_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">hal_timer.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="hal__timer_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#ifndef HAL_TIMER_2026_H</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#define HAL_TIMER_2026_H</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#include &quot;esp_err.h&quot;</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#include &quot;<a class="code" href="timer__2026_8h.html">timer_2026.h</a>&quot;</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="};">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structhal__timer__t.html">   36</a></span><span class="keyword">typedef</span> <span class="keyword">struct </span>{</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a19d802579b5e0aa6a55347ce6b877e31">   48</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a19d802579b5e0aa6a55347ce6b877e31">init</a>)(</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        uint32_t divider,</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a> direction,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a> reload</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    );</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#affa0ae24e12f0c6741a2b248f42a821c">   61</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#affa0ae24e12f0c6741a2b248f42a821c">start</a>)(</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    );</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a32ed3b0bbcef6c849f085e1a9921010b">   71</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a32ed3b0bbcef6c849f085e1a9921010b">stop</a>)(</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    );</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">   81</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">reset</a>)(</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    );</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e">   94</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e">read</a>)(</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>        uint64_t *value</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    );</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">  107</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">set_alarm</a>)(</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        uint64_t value</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    );</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a162cb704707f7e327edaab8b2c0a27f0">  122</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a162cb704707f7e327edaab8b2c0a27f0">alarm_status</a>)(</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num,</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        <span class="keywordtype">bool</span> *state</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    );</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno"><a class="line" href="structhal__timer__t.html#a25b3b7bf4d5a7ea209825d6a314ad76b">  133</a></span>    esp_err_t (*<a class="code hl_variable" href="structhal__timer__t.html#a25b3b7bf4d5a7ea209825d6a314ad76b">clear_alarm</a>)(</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>        <a class="code hl_enumeration" href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a> num</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    );</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>} <a class="code hl_struct" href="structhal__timer__t.html">hal_timer_t</a>;</div>
+</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span><span class="keyword">extern</span> <span class="keyword">const</span> <a class="code hl_struct" href="structhal__timer__t.html">hal_timer_t</a> <a class="code hl_variable" href="hal__timer_8c.html#a4e3d25e075f1d61647d84d5a7a6e99db">HAL_TIMER</a>;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="agroup__timer__types_html_ga49c2cceded256fe7e300a23b2939b53c"><div class="ttname"><a href="group__timer__types.html#ga49c2cceded256fe7e300a23b2939b53c">timer_direction_e_t</a></div><div class="ttdeci">timer_direction_e_t</div><div class="ttdoc">Direccion de conteo del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00048">timer_2026.h:48</a></div></div>
+<div class="ttc" id="agroup__timer__types_html_ga6b590c497767aa3d0f4eb2cdc20d9ee8"><div class="ttname"><a href="group__timer__types.html#ga6b590c497767aa3d0f4eb2cdc20d9ee8">timer_num_e_t</a></div><div class="ttdeci">timer_num_e_t</div><div class="ttdoc">Seleccion del temporizador del grupo 0.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00040">timer_2026.h:40</a></div></div>
+<div class="ttc" id="agroup__timer__types_html_ga95aadc824fca3cdaab643df091b6d68e"><div class="ttname"><a href="group__timer__types.html#ga95aadc824fca3cdaab643df091b6d68e">timer_reload_e_t</a></div><div class="ttdeci">timer_reload_e_t</div><div class="ttdoc">Modo de recarga del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="timer__2026_8h_source.html#l00056">timer_2026.h:56</a></div></div>
+<div class="ttc" id="ahal__timer_8c_html_a4e3d25e075f1d61647d84d5a7a6e99db"><div class="ttname"><a href="hal__timer_8c.html#a4e3d25e075f1d61647d84d5a7a6e99db">HAL_TIMER</a></div><div class="ttdeci">const hal_timer_t HAL_TIMER</div><div class="ttdoc">Tabla de funciones de la HAL Timer.</div><div class="ttdef"><b>Definición</b> <a href="hal__timer_8c_source.html#l00028">hal_timer.c:28</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html"><div class="ttname"><a href="structhal__timer__t.html">hal_timer_t</a></div><div class="ttdoc">Interfaz de abstraccion del Timer.</div><div class="ttdef"><b>Definición</b> <a href="#l00036">hal_timer.h:36</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a093dfdbf534a4b943aa9c53b62d197ae"><div class="ttname"><a href="structhal__timer__t.html#a093dfdbf534a4b943aa9c53b62d197ae">hal_timer_t::set_alarm</a></div><div class="ttdeci">esp_err_t(*) set_alarm(timer_num_e_t num, uint64_t value)</div><div class="ttdoc">Configura y habilita una alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00107">hal_timer.h:107</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a162cb704707f7e327edaab8b2c0a27f0"><div class="ttname"><a href="structhal__timer__t.html#a162cb704707f7e327edaab8b2c0a27f0">hal_timer_t::alarm_status</a></div><div class="ttdeci">esp_err_t(*) alarm_status(timer_num_e_t num, bool *state)</div><div class="ttdoc">Consulta el estado de una alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00122">hal_timer.h:122</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a19d802579b5e0aa6a55347ce6b877e31"><div class="ttname"><a href="structhal__timer__t.html#a19d802579b5e0aa6a55347ce6b877e31">hal_timer_t::init</a></div><div class="ttdeci">esp_err_t(*) init(timer_num_e_t num, uint32_t divider, timer_direction_e_t direction, timer_reload_e_t reload)</div><div class="ttdoc">Inicializa y configura un temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00048">hal_timer.h:48</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a25b3b7bf4d5a7ea209825d6a314ad76b"><div class="ttname"><a href="structhal__timer__t.html#a25b3b7bf4d5a7ea209825d6a314ad76b">hal_timer_t::clear_alarm</a></div><div class="ttdeci">esp_err_t(*) clear_alarm(timer_num_e_t num)</div><div class="ttdoc">Limpia y rearma una alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00133">hal_timer.h:133</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a32ed3b0bbcef6c849f085e1a9921010b"><div class="ttname"><a href="structhal__timer__t.html#a32ed3b0bbcef6c849f085e1a9921010b">hal_timer_t::stop</a></div><div class="ttdeci">esp_err_t(*) stop(timer_num_e_t num)</div><div class="ttdoc">Detiene el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00071">hal_timer.h:71</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_a9583242e3400e555af5386e9eb502f9e"><div class="ttname"><a href="structhal__timer__t.html#a9583242e3400e555af5386e9eb502f9e">hal_timer_t::read</a></div><div class="ttdeci">esp_err_t(*) read(timer_num_e_t num, uint64_t *value)</div><div class="ttdoc">Lee el valor actual del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00094">hal_timer.h:94</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_abf90017920e7e9576b2a354034f41d5a"><div class="ttname"><a href="structhal__timer__t.html#abf90017920e7e9576b2a354034f41d5a">hal_timer_t::reset</a></div><div class="ttdeci">esp_err_t(*) reset(timer_num_e_t num)</div><div class="ttdoc">Reinicia el contador a cero.</div><div class="ttdef"><b>Definición</b> <a href="#l00081">hal_timer.h:81</a></div></div>
+<div class="ttc" id="astructhal__timer__t_html_affa0ae24e12f0c6741a2b248f42a821c"><div class="ttname"><a href="structhal__timer__t.html#affa0ae24e12f0c6741a2b248f42a821c">hal_timer_t::start</a></div><div class="ttdeci">esp_err_t(*) start(timer_num_e_t num)</div><div class="ttdoc">Inicia el contador del temporizador.</div><div class="ttdef"><b>Definición</b> <a href="#l00061">hal_timer.h:61</a></div></div>
+<div class="ttc" id="atimer__2026_8h_html"><div class="ttname"><a href="timer__2026_8h.html">timer_2026.h</a></div><div class="ttdoc">Interfaz publica del driver Timer para ESP32.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_2a07f5e59a57fee9a62d26416ff49667.html">hal_2026</a></li><li class="navelem"><a href="dir_31b442509834b56849239c3d48235b88.html">include</a></li><li class="navelem"><a href="hal__timer_8h.html">hal_timer.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<map id="components/timer_2026/include/timer_2026.h" name="components/timer_2026/include/timer_2026.h">
+<area shape="rect" id="Node000001" title="Interfaz publica del driver Timer para ESP32." alt="" coords="112,5,272,48"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,96,81,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,50,81,91,78,86,152,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="104,96,182,123"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,47,160,85,157,81,177,50"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="206,96,280,123"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="207,46,230,83,224,82,204,51"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="304,96,368,123"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="230,46,303,88,298,88,229,51"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="bsp_rgb_write" name="bsp_rgb_write">
+<area shape="rect" id="Node000001" title="Establece el color del LED RGB." alt="" coords="5,29,108,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="30,29,26,21,29,11,40,5,57,3,75,5,86,14,80,14,73,10,56,8,41,10,33,14,31,20,35,29"/>
+<area shape="rect" id="Node000002" href="$bsp_8c.html#a0d30e16435ca070421f437d8f3dacc81" title="Controla un LED mediante un puntero." alt="" coords="156,29,257,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,40,143,42,138,43,108,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="180,28,176,21,179,11,189,5,206,3,225,5,235,15,230,14,223,10,206,8,191,10,183,14,181,20,185,30"/>
+</map>

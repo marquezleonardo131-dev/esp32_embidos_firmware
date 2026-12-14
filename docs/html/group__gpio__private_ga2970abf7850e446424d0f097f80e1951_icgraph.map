@@ -1,0 +1,16 @@
+<map id="valid_gpio" name="valid_gpio">
+<area shape="rect" id="Node000001" title="Verifica si el GPIO seleccionado es valido." alt="" coords="149,141,228,168"/>
+<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="210,126,203,122,188,120,175,122,167,126,166,132,169,141,164,140,160,133,163,123,173,117,188,115,205,117,215,126"/>
+<area shape="rect" id="Node000002" href="$group__gpio__functions.html#ga488ba8cac786a62ba0e186d7ef124c8b" title=" " alt="" coords="5,29,101,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,131,135,101,99,70,83,59,82,54,102,66,138,97,169,130"/>
+<area shape="rect" id="Node000003" href="$group__gpio__functions.html#gaa6404884e3e6cf9990f2fad5f6133bdc" title=" " alt="" coords="14,104,92,131"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="131,141,92,131,91,125,136,138"/>
+<area shape="rect" id="Node000004" href="$group__gpio__functions.html#ga6962e847a91d069a2be7f29aa9cf4ba8" title=" " alt="" coords="10,179,96,205"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="132,171,98,183,95,178,136,168"/>
+<area shape="rect" id="Node000005" href="$group__gpio__functions.html#ga7edbe29f497e0490a91cb1b60b634916" title=" " alt="" coords="13,253,93,280"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="161,180,72,255,69,251,157,177"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="74,15,68,10,53,8,39,10,32,14,30,20,34,28,29,29,25,21,28,11,37,5,53,3,70,5,79,13"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="74,90,68,85,53,83,39,85,32,89,30,95,34,103,29,104,25,95,28,86,37,80,53,77,70,80,79,88"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="74,164,68,160,53,157,39,159,32,164,30,170,34,178,29,179,25,170,28,161,37,154,53,152,70,155,79,163"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="74,238,68,234,53,232,39,234,32,238,30,244,34,253,29,253,25,245,28,235,37,229,53,227,70,229,80,238"/>
+</map>

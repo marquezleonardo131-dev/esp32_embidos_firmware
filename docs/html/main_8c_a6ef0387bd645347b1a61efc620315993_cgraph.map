@@ -1,0 +1,61 @@
+<map id="process" name="process">
+<area shape="rect" id="Node000001" title="Ejecuta continuamente la aplicacion." alt="" coords="5,304,73,331"/>
+<area shape="poly" id="edge42_Node000001_Node000001" title=" " alt="" coords="15,304,11,295,14,286,23,280,39,277,56,280,66,288,61,290,54,285,39,283,25,285,18,289,16,295,20,303"/>
+<area shape="rect" id="Node000002" href="$main_8c.html#afabb9adec57cba3a0cf05e115c867fc4" title="Alterna el LED cuando existe una alarma pendiente." alt="" coords="796,97,956,124"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="72,303,122,285,187,267,260,253,334,247,515,247,560,244,597,236,628,223,657,208,716,171,752,152,795,134,818,128,813,130,797,138,754,156,719,175,660,212,631,228,599,241,561,249,515,252,334,252,261,258,188,272,124,290,75,307"/>
+<area shape="rect" id="Node000006" href="$main_8c.html#a64dc7d2d359e36773f205e64bbcafa5b" title="Detecta pulsaciones cortas y largas con antirrebote." alt="" coords="121,367,231,393"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="70,329,133,358,129,361,71,334"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="844,96,839,89,843,79,856,73,876,71,898,73,912,82,906,82,897,78,876,76,857,78,847,83,844,88,849,98"/>
+<area shape="rect" id="Node000003" href="$bsp_8c.html#a0d30e16435ca070421f437d8f3dacc81" title="Controla un LED mediante un puntero." alt="" coords="1034,179,1135,205"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="924,122,957,134,1043,172,1038,172,955,138,924,127"/>
+<area shape="rect" id="Node000004" href="$bsp__timer_8c.html#ab084ac431a2d47e48fa449661bf844ac" title="Consulta si existe una alarma pendiente." alt="" coords="1004,29,1165,56"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="918,94,1003,65,1028,60,1023,62,1005,71,920,99"/>
+<area shape="rect" id="Node000005" href="$bsp__timer_8c.html#a93eb4137ca7570f27a7f45234ab38348" title="Limpia y rearma la alarma." alt="" coords="1008,104,1161,131"/>
+<area shape="poly" id="edge7_Node000002_Node000005" title=" " alt="" coords="956,111,995,114,990,115,957,116"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="1049,177,1043,170,1047,160,1061,154,1085,152,1109,155,1124,164,1119,163,1108,160,1084,157,1063,159,1051,164,1048,169,1054,179"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="1049,28,1043,21,1047,11,1061,5,1085,3,1109,5,1124,14,1119,14,1108,10,1084,8,1063,10,1051,15,1048,20,1054,29"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="1049,103,1043,95,1047,86,1061,79,1085,77,1109,80,1124,89,1119,89,1108,85,1084,83,1063,85,1051,89,1048,95,1054,104"/>
+<area shape="poly" id="edge32_Node000006_Node000006" title=" " alt="" coords="151,366,148,358,150,349,160,342,176,340,193,343,203,351,197,352,191,348,176,345,162,347,155,352,153,358,157,366"/>
+<area shape="rect" id="Node000007" href="$bsp_8c.html#a108ccd37e90463f09524faca30cf07c2" title="Lee el estado logico de un boton." alt="" coords="279,441,392,468"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="207,391,294,433,289,435,206,397"/>
+<area shape="rect" id="Node000008" href="$main_8c.html#aadfa553b2152bcf48cfc1f86a14938f9" title="Cambia el estado despues de una pulsacion de 3 s." alt="" coords="440,312,587,339"/>
+<area shape="poly" id="edge12_Node000006_Node000008" title=" " alt="" coords="197,364,234,344,278,328,353,317,427,318,422,320,353,323,280,333,236,349,200,368"/>
+<area shape="rect" id="Node000020" href="$main_8c.html#a0286bc64c9d9e45f0af322fc41921751" title="Procesa los contadores y colores del sistema." alt="" coords="482,492,545,519"/>
+<area shape="poly" id="edge33_Node000006_Node000020" title=" " alt="" coords="187,391,225,436,251,459,280,478,328,494,377,503,425,507,469,509,464,509,425,512,377,509,326,499,278,482,248,464,221,440,186,397"/>
+<area shape="rect" id="Node000021" href="$main_8c.html#af1a9e4f08d93edfb9e51c19e0eda2e4b" title="Inicia RUNNING mediante una pulsacion corta." alt="" coords="302,367,369,393"/>
+<area shape="poly" id="edge38_Node000006_Node000021" title=" " alt="" coords="231,377,289,379,284,381,232,383"/>
+<area shape="poly" id="edge11_Node000007_Node000007" title=" " alt="" coords="308,440,303,433,306,423,318,417,336,415,355,417,367,426,361,426,353,422,336,420,319,422,311,427,308,432,313,442"/>
+<area shape="poly" id="edge31_Node000008_Node000008" title=" " alt="" coords="483,311,478,303,481,294,494,287,514,285,535,288,548,297,542,297,533,293,513,291,495,293,485,297,483,303,488,312"/>
+<area shape="rect" id="Node000009" href="$main_8c.html#a1b9c595ea3404a5ad1cf674e46bb6cf2" title="Ejecuta las acciones de entrada de cada estado." alt="" coords="635,356,748,383"/>
+<area shape="poly" id="edge13_Node000008_Node000009" title=" " alt="" coords="570,337,622,351,617,352,570,342"/>
+<area shape="poly" id="edge16_Node000009_Node000003" title=" " alt="" coords="703,353,741,315,767,293,795,275,851,248,910,227,1021,202,1016,204,912,232,853,253,797,280,770,298,745,319,706,358"/>
+<area shape="poly" id="edge19_Node000009_Node000009" title=" " alt="" coords="661,355,655,347,659,338,671,331,691,329,713,332,725,341,720,341,711,337,691,335,673,337,663,341,661,347,666,356"/>
+<area shape="rect" id="Node000010" href="$main_8c.html#a8ae1cf21cf58c4228ec9246dd7e00019" title="Imprime las instrucciones del sistema." alt="" coords="834,439,918,465"/>
+<area shape="poly" id="edge14_Node000009_Node000010" title=" " alt="" coords="724,381,833,432,828,432,723,386"/>
+<area shape="rect" id="Node000011" href="$bsp__timer_8c.html#ac679b296dc3c1b82fab448bb4e838625" title="Detiene el temporizador." alt="" coords="1029,260,1140,287"/>
+<area shape="poly" id="edge17_Node000009_Node000011" title=" " alt="" coords="711,353,749,330,795,309,851,294,909,283,1016,275,1011,276,910,289,853,299,797,315,751,335,713,358"/>
+<area shape="rect" id="Node000012" href="$main_8c.html#a6e0af8f13f978077ee9528758b539611" title="Configura el periodo completo del LED indicador." alt="" coords="800,172,952,199"/>
+<area shape="poly" id="edge20_Node000009_Node000012" title=" " alt="" coords="697,354,732,289,760,250,794,215,812,207,817,204,798,219,764,253,736,292,700,358"/>
+<area shape="rect" id="Node000016" href="$main_8c.html#aa4b6e50008ff2bc148fece614f80d419" title="Imprime el estado, los contadores y el color." alt="" coords="808,513,945,556"/>
+<area shape="poly" id="edge25_Node000009_Node000016" title=" " alt="" coords="705,381,746,425,798,475,832,505,827,503,794,479,742,428,703,386"/>
+<area shape="rect" id="Node000017" href="$main_8c.html#a4f1764dfdecd70f35900ee656c4714f9" title="Reinicia los contadores y apaga el LED RGB." alt="" coords="808,348,944,391"/>
+<area shape="poly" id="edge27_Node000009_Node000017" title=" " alt="" coords="748,367,796,369,790,370,749,372"/>
+<area shape="poly" id="edge15_Node000010_Node000010" title=" " alt="" coords="844,437,839,430,843,420,856,414,876,412,898,415,911,424,906,423,897,420,876,417,857,419,847,424,844,429,849,439"/>
+<area shape="poly" id="edge18_Node000011_Node000011" title=" " alt="" coords="1049,259,1043,251,1047,242,1061,235,1085,233,1109,236,1124,245,1119,245,1108,241,1084,239,1063,241,1051,245,1048,251,1054,260"/>
+<area shape="poly" id="edge21_Node000012_Node000003" title=" " alt="" coords="952,185,1021,189,1016,190,953,190"/>
+<area shape="poly" id="edge22_Node000012_Node000005" title=" " alt="" coords="918,169,1003,140,1028,135,1023,137,1005,145,920,174"/>
+<area shape="poly" id="edge23_Node000012_Node000011" title=" " alt="" coords="910,197,1039,253,1034,254,910,202"/>
+<area shape="poly" id="edge24_Node000012_Node000012" title=" " alt="" coords="844,171,839,163,843,154,856,147,876,145,898,148,912,157,906,157,897,153,876,151,857,153,847,157,844,163,849,172"/>
+<area shape="poly" id="edge26_Node000016_Node000016" title=" " alt="" coords="841,511,839,503,845,494,858,489,876,487,896,489,910,498,904,497,895,494,876,492,859,494,849,499,844,505,845,514"/>
+<area shape="poly" id="edge30_Node000017_Node000017" title=" " alt="" coords="841,346,839,338,845,329,858,323,876,321,896,324,910,333,904,332,895,329,876,327,859,329,849,333,844,339,845,349"/>
+<area shape="rect" id="Node000018" href="$main_8c.html#a3757d44eb70a1f79a84eea5beccbe04a" title="Selecciona un color utilizando el BSP GPIO." alt="" coords="1035,468,1134,495"/>
+<area shape="poly" id="edge28_Node000017_Node000018" title=" " alt="" coords="933,389,958,400,1053,460,1048,459,955,405,932,394"/>
+<area shape="poly" id="edge29_Node000018_Node000018" title=" " alt="" coords="1049,466,1043,459,1047,450,1061,443,1085,441,1109,444,1124,453,1119,452,1108,449,1084,447,1063,449,1051,453,1048,459,1054,469"/>
+<area shape="poly" id="edge34_Node000020_Node000009" title=" " alt="" coords="531,489,658,393,663,392,534,494"/>
+<area shape="poly" id="edge35_Node000020_Node000016" title=" " alt="" coords="546,505,794,528,789,528,545,511"/>
+<area shape="poly" id="edge36_Node000020_Node000018" title=" " alt="" coords="546,516,620,543,723,569,780,578,839,581,898,578,956,565,984,554,1011,538,1055,506,1060,505,1014,542,987,558,957,571,899,583,839,587,780,583,722,574,619,548,545,521"/>
+<area shape="poly" id="edge37_Node000020_Node000020" title=" " alt="" coords="483,490,478,483,481,474,494,467,514,465,535,468,548,477,542,476,533,473,513,471,495,473,485,477,483,483,488,493"/>
+<area shape="poly" id="edge39_Node000021_Node000009" title=" " alt="" coords="369,376,622,370,617,373,370,382"/>
+<area shape="poly" id="edge40_Node000021_Node000020" title=" " alt="" coords="370,391,394,403,446,441,490,481,484,481,443,445,391,408,370,396"/>
+<area shape="poly" id="edge41_Node000021_Node000021" title=" " alt="" coords="308,366,303,358,306,348,318,342,336,340,355,343,367,351,361,351,353,348,336,345,319,347,311,352,308,357,313,367"/>
+</map>

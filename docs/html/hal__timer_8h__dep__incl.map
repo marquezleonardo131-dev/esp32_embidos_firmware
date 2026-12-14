@@ -1,0 +1,11 @@
+<map id="components/hal_2026/include/hal_timer.h" name="components/hal_2026/include/hal_timer.h">
+<area shape="rect" id="Node000001" title="Capa de abstraccion de hardware para el Timer." alt="" coords="162,5,311,48"/>
+<area shape="rect" id="Node000002" href="$bsp__timer_8h.html" title="Interfaz BSP para los temporizadores de la tarjeta." alt="" coords="66,96,228,139"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,57,170,98,166,94,203,61"/>
+<area shape="rect" id="Node000005" href="$hal__timer_8c.html" title="Implementacion de la HAL Timer para ESP32." alt="" coords="253,96,401,139"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="269,56,309,96,304,96,268,62"/>
+<area shape="rect" id="Node000003" href="$bsp__timer_8c.html" title="Implementacion del BSP Timer." alt="" coords="5,187,148,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,150,95,188,91,184,119,152"/>
+<area shape="rect" id="Node000004" href="$main_8c.html" title="Laboratorio 1 &#45; Version 2 mediante BSP y HAL." alt="" coords="172,195,264,221"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="174,148,211,194,205,194,172,153"/>
+</map>

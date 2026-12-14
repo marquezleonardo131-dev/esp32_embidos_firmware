@@ -1,0 +1,7 @@
+<map id="bsp_timer_board" name="bsp_timer_board">
+<area shape="rect" id="Node000001" title="Inicializa el temporizador de la tarjeta." alt="" coords="5,29,123,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="36,29,32,21,35,11,46,5,64,3,83,5,95,14,89,14,81,10,64,8,48,10,39,15,37,20,42,29"/>
+<area shape="rect" id="Node000002" href="$bsp__timer_8c.html#a812d094b144aea088d18affca7f0abe2" title="Inicializa un temporizador." alt="" coords="171,29,273,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="123,40,158,42,152,43,123,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="194,28,190,21,193,11,204,5,222,3,241,5,252,15,247,14,239,10,222,8,206,10,197,15,195,20,199,30"/>
+</map>

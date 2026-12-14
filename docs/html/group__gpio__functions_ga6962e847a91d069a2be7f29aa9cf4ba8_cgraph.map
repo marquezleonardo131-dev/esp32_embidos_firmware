@@ -1,0 +1,7 @@
+<map id="gpio_salida" name="gpio_salida">
+<area shape="rect" id="Node000001" title="Configura un GPIO como salida digital." alt="" coords="5,29,92,56"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="25,29,21,21,24,11,33,5,49,3,65,5,74,14,69,14,63,10,48,8,35,10,28,14,27,20,30,29"/>
+<area shape="rect" id="Node000002" href="$group__gpio__private.html#ga2970abf7850e446424d0f097f80e1951" title="Verifica si el GPIO seleccionado es valido." alt="" coords="140,29,219,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="92,40,127,42,121,43,92,45"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="156,28,152,21,155,11,164,5,179,3,196,5,205,15,200,14,193,10,179,8,166,10,159,14,158,20,161,30"/>
+</map>

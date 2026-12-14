@@ -1,0 +1,7 @@
+<map id="timer_reset" name="timer_reset">
+<area shape="rect" id="Node000001" title="Reinicia el valor del contador a cero." alt="" coords="128,29,214,56"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="191,14,185,10,171,8,158,10,151,14,149,20,153,30,148,28,144,21,147,11,156,5,171,3,187,5,196,15"/>
+<area shape="rect" id="Node000002" href="$group__timer__functions.html#gac6020b2e848578ef76510d6a48851899" title="Inicializa y configura el temporizador." alt="" coords="5,29,80,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,43,80,45,80,40,115,42"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="63,14,56,10,42,8,30,10,23,14,21,20,25,29,19,29,16,21,19,11,28,5,43,3,58,5,68,14"/>
+</map>

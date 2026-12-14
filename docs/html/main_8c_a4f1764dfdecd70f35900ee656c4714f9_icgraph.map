@@ -1,0 +1,29 @@
+<map id="todas_las_variables_a_reiniciadas" name="todas_las_variables_a_reiniciadas">
+<area shape="rect" id="Node000001" title="Reinicia los contadores y apaga el LED RGB." alt="" coords="871,96,1008,139"/>
+<area shape="poly" id="edge19_Node000001_Node000001" title=" " alt="" coords="966,80,957,77,939,75,924,77,914,81,910,87,911,97,906,94,905,86,910,77,922,71,940,69,958,72,971,81"/>
+<area shape="rect" id="Node000002" href="$main_8c.html#a1b9c595ea3404a5ad1cf674e46bb6cf2" title="Ejecuta las acciones de entrada de cada estado." alt="" coords="710,104,823,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="853,118,824,120,824,115,858,117"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="788,88,781,85,767,83,753,85,746,89,744,95,747,105,743,102,738,95,741,86,751,80,767,77,783,80,793,89"/>
+<area shape="rect" id="Node000003" href="$main_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70" title="Inicializa los recursos y ejecuta la aplicacion." alt="" coords="5,55,83,81"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="730,95,684,70,622,41,552,17,515,11,479,8,300,8,238,13,178,25,81,56,78,52,177,20,238,8,300,3,479,3,516,5,553,12,624,36,686,65,735,96"/>
+<area shape="rect" id="Node000004" href="$main_8c.html#aadfa553b2152bcf48cfc1f86a14938f9" title="Cambia el estado despues de una pulsacion de 3 s." alt="" coords="404,67,551,93"/>
+<area shape="poly" id="edge5_Node000002_Node000004" title=" " alt="" coords="692,108,551,92,551,87,697,108"/>
+<area shape="rect" id="Node000007" href="$main_8c.html#a0286bc64c9d9e45f0af322fc41921751" title="Procesa los contadores y colores del sistema." alt="" coords="599,141,662,168"/>
+<area shape="poly" id="edge12_Node000002_Node000007" title=" " alt="" coords="704,135,663,149,662,143,698,136"/>
+<area shape="rect" id="Node000008" href="$main_8c.html#af1a9e4f08d93edfb9e51c19e0eda2e4b" title="Inicia RUNNING mediante una pulsacion corta." alt="" coords="444,192,511,219"/>
+<area shape="poly" id="edge18_Node000002_Node000008" title=" " alt="" coords="738,139,702,164,663,182,623,194,582,201,512,207,511,202,581,196,622,189,661,178,700,159,733,141"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="63,40,57,36,44,33,32,35,26,40,24,46,28,54,22,55,19,46,21,37,30,30,44,28,59,31,68,39"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="502,51,494,48,477,45,462,47,454,52,452,57,456,67,451,65,446,58,449,48,460,42,478,40,496,43,507,52"/>
+<area shape="rect" id="Node000005" href="$main_8c.html#a64dc7d2d359e36773f205e64bbcafa5b" title="Detecta pulsaciones cortas y largas con antirrebote." alt="" coords="246,105,356,132"/>
+<area shape="poly" id="edge7_Node000004_Node000005" title=" " alt="" coords="396,98,357,109,356,104,401,97"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="323,90,316,86,301,84,287,86,280,90,278,96,282,106,277,104,273,97,276,87,286,81,301,79,318,81,328,90"/>
+<area shape="rect" id="Node000006" href="$main_8c.html#a6ef0387bd645347b1a61efc620315993" title="Ejecuta continuamente la aplicacion." alt="" coords="131,92,198,119"/>
+<area shape="poly" id="edge9_Node000005_Node000006" title=" " alt="" coords="228,112,199,111,198,106,233,111"/>
+<area shape="poly" id="edge10_Node000006_Node000003" title=" " alt="" coords="113,92,83,83,82,77,118,89"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="183,77,177,73,164,71,152,73,146,77,144,83,148,92,143,91,139,83,142,74,150,68,164,65,179,68,188,77"/>
+<area shape="poly" id="edge13_Node000007_Node000005" title=" " alt="" coords="581,150,356,127,357,122,586,149"/>
+<area shape="poly" id="edge14_Node000007_Node000007" title=" " alt="" coords="652,125,645,122,630,120,617,122,609,126,607,132,611,142,606,140,602,133,605,123,615,117,630,115,647,117,657,127"/>
+<area shape="poly" id="edge15_Node000007_Node000008" title=" " alt="" coords="586,169,512,197,511,192,581,170"/>
+<area shape="poly" id="edge16_Node000008_Node000005" title=" " alt="" coords="432,185,330,135,331,130,437,185"/>
+<area shape="poly" id="edge17_Node000008_Node000008" title=" " alt="" coords="502,176,494,173,477,171,462,173,454,177,452,183,456,193,451,190,446,183,449,174,460,168,478,165,496,168,507,177"/>
+</map>

@@ -1,0 +1,243 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Firmware ESP32 - PANTHER48: Archivo de código fuente components/timer_2026/include/timer_config_2026.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Firmware ESP32 - PANTHER48<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Arquitectura modular Driver, HAL, BSP y Aplicacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('timer__config__2026_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">timer_config_2026.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="timer__config__2026_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#ifndef TIMER_CONFIG_2026_H</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#define TIMER_CONFIG_2026_H</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment">/* ================= REGISTROS TIMER 0 ================= */</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#gab062f14a1ae4c186679af259481e27d4">   37</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#gab062f14a1ae4c186679af259481e27d4">ptr_timg_t0config</a>  = (uint32_t *)0x3FF5F000UL; </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#ga99ec519cd97e4181e25f2771da34f6cf">   38</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#ga99ec519cd97e4181e25f2771da34f6cf">ptr_timg_t0lo</a>      = (uint32_t *)0x3FF5F004UL; </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#ga558db4c2eb1152abc9584021e92f4e00">   39</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#ga558db4c2eb1152abc9584021e92f4e00">ptr_timg_t0hi</a>      = (uint32_t *)0x3FF5F008UL; </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#gad756b947f0a98681d18e5456239f8616">   40</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#gad756b947f0a98681d18e5456239f8616">ptr_timg_t0update</a>  = (uint32_t *)0x3FF5F00CUL; </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#ga3af4b8f07f04fb786e538776d99775a1">   41</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#ga3af4b8f07f04fb786e538776d99775a1">ptr_timg_t0alarmlo</a> = (uint32_t *)0x3FF5F010UL; </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#ga25d45e40dbbd30ff9f963b4f9cb2fb5b">   42</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#ga25d45e40dbbd30ff9f963b4f9cb2fb5b">ptr_timg_t0alarmhi</a> = (uint32_t *)0x3FF5F014UL; </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#ga217cd854efe3ad2e635fc9852f9e5de3">   43</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#ga217cd854efe3ad2e635fc9852f9e5de3">ptr_timg_t0loadlo</a>  = (uint32_t *)0x3FF5F018UL; </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#gad117074c38a54816a26e59c2f50f87cc">   44</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#gad117074c38a54816a26e59c2f50f87cc">ptr_timg_t0loadhi</a>  = (uint32_t *)0x3FF5F01CUL; </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="group__timer0__registers.html#gaf6fea0eedc22f95ce277ec9d823b0e64">   45</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer0__registers.html#gaf6fea0eedc22f95ce277ec9d823b0e64">ptr_timg_t0load</a>    = (uint32_t *)0x3FF5F020UL; </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment">/* ================= REGISTROS TIMER 1 ================= */</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#gaf8c52225d439879476c0467ac93b8709">   62</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#gaf8c52225d439879476c0467ac93b8709">ptr_timg_t1config</a>  = (uint32_t *)0x3FF5F024UL; </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#gab3aaca4668839fc73c55f198ca317645">   63</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#gab3aaca4668839fc73c55f198ca317645">ptr_timg_t1lo</a>      = (uint32_t *)0x3FF5F028UL; </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#ga8eafafd5e13d25180096fefcf0f982cb">   64</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#ga8eafafd5e13d25180096fefcf0f982cb">ptr_timg_t1hi</a>      = (uint32_t *)0x3FF5F02CUL; </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#ga57e6e756cb48bd5e7fc74e0bf18b3c4e">   65</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#ga57e6e756cb48bd5e7fc74e0bf18b3c4e">ptr_timg_t1update</a>  = (uint32_t *)0x3FF5F030UL; </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#ga136096b449dcfa821e7daa26b6cc85d2">   66</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#ga136096b449dcfa821e7daa26b6cc85d2">ptr_timg_t1alarmlo</a> = (uint32_t *)0x3FF5F034UL; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#ga5e5fd81704d6098aa1f96e140790ea20">   67</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#ga5e5fd81704d6098aa1f96e140790ea20">ptr_timg_t1alarmhi</a> = (uint32_t *)0x3FF5F038UL; </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#ga371f0573ccede89ff72ef0bf8b8aa0a5">   68</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#ga371f0573ccede89ff72ef0bf8b8aa0a5">ptr_timg_t1loadlo</a>  = (uint32_t *)0x3FF5F03CUL; </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#gaf54b9ba58dead58b05a355f646c142c3">   69</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#gaf54b9ba58dead58b05a355f646c142c3">ptr_timg_t1loadhi</a>  = (uint32_t *)0x3FF5F040UL; </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="group__timer1__registers.html#gab0452aeff92e13269c67e872db7f3917">   70</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer1__registers.html#gab0452aeff92e13269c67e872db7f3917">ptr_timg_t1load</a>    = (uint32_t *)0x3FF5F044UL; </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment">/* ================= REGISTROS DE INTERRUPCION ================= */</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="group__timer__interrupt__registers.html#gaf2faedadf590eae7df7279428282392b">   87</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer__interrupt__registers.html#gaf2faedadf590eae7df7279428282392b">ptr_timg_int_ena</a> = (uint32_t *)0x3FF5F098UL; </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="group__timer__interrupt__registers.html#ga06978d1053356593a1b36a04d18ad5ab">   88</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer__interrupt__registers.html#ga06978d1053356593a1b36a04d18ad5ab">ptr_timg_int_raw</a> = (uint32_t *)0x3FF5F09CUL; </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="group__timer__interrupt__registers.html#ga9b122494549acbfb2df8c374a60a6a46">   89</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer__interrupt__registers.html#ga9b122494549acbfb2df8c374a60a6a46">ptr_timg_int_st</a>  = (uint32_t *)0x3FF5F0A0UL; </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="group__timer__interrupt__registers.html#gab58b54bd29e8fbb0fdcb52eac2df336d">   90</a></span><span class="keyword">static</span> <span class="keyword">volatile</span> uint32_t * <span class="keyword">const</span> <a class="code hl_variable" href="group__timer__interrupt__registers.html#gab58b54bd29e8fbb0fdcb52eac2df336d">ptr_timg_int_clr</a> = (uint32_t *)0x3FF5F0A4UL; </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment">/* ================= MACROS DE REGISTROS ================= */</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#ga828983ed78a7787f3d4bf6181fe93c93">  107</a></span><span class="preprocessor">#define TIMER_EN             (1UL &lt;&lt; 31) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#gaf0d727a42e556b124f9b7ad1e98cc81b">  108</a></span><span class="preprocessor">#define TIMER_INCREASE       (1UL &lt;&lt; 30) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#ga8684c6880139bb93fe7d34c425237e1f">  109</a></span><span class="preprocessor">#define TIMER_AUTORELOAD     (1UL &lt;&lt; 29) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#ga2d04c1490497154d7be3c3b3f84f29da">  111</a></span><span class="preprocessor">#define TIMER_DIVIDER_SHIFT  13U             </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#ga1a4bf8e146498f3d435060408abcb8f5">  112</a></span><span class="preprocessor">#define TIMER_DIVIDER_MASK   (0xFFFFUL &lt;&lt; 13) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#gad4f6d4a913817e93b222268899dea573">  114</a></span><span class="preprocessor">#define TIMER_EDGE_INT_EN    (1UL &lt;&lt; 12) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#ga701dfcac3d9ec052544b2c097d57a639">  115</a></span><span class="preprocessor">#define TIMER_LEVEL_INT_EN   (1UL &lt;&lt; 11) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="group__timer__config__masks.html#gadc9cec94c539e1ce5bcb170acbaaa17c">  116</a></span><span class="preprocessor">#define TIMER_ALARM_EN       (1UL &lt;&lt; 10) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span> </div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment">/* ================= MACROS DE INTERRUPCION ================= */</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="group__timer__interrupt__masks.html#gabf530d8bf3a571669a1303541672faf2">  130</a></span><span class="preprocessor">#define TIMER0_INT   (1UL &lt;&lt; 0) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno"><a class="line" href="group__timer__interrupt__masks.html#ga8b9423f4525b671a1f01e0bc82202017">  131</a></span><span class="preprocessor">#define TIMER1_INT   (1UL &lt;&lt; 1) </span><span class="preprocessor"></span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="comment">/* ================= CONSTANTES ================= */</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="group__timer__constants.html#gaaea005b34ab984b9b117f9fafacbe985">  155</a></span><span class="preprocessor">#define TIMER_APB_CLK_HZ     80000000UL</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="group__timer__constants.html#gadbc50ac1eabfd3bd9cefdd7269cf3afa">  163</a></span><span class="preprocessor">#define TIMER_MIN_DIVIDER    2U</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="group__timer__constants.html#gaa7264d82c39237ee99152080421eae80">  174</a></span><span class="preprocessor">#define TIMER_MAX_DIVIDER    65536UL</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span></div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span> </div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><span class="comment">/* ================= MACROS DE VALIDACION ================= */</span></div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span></div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno"><a class="line" href="group__timer__validation.html#ga65d4b8023bf49de9c65d3f46ee9eb159">  196</a></span><span class="preprocessor">#define IS_TIMER(NUM)       (((NUM) == 0) || ((NUM) == 1))</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span></div>
+<div class="foldopen" id="foldopen00209" data-start="" data-end="">
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="group__timer__validation.html#gad41c2950196e8989df7c6ad7bde255b5">  209</a></span><span class="preprocessor">#define IS_DIVIDER(DIV)     (((DIV) &gt;= TIMER_MIN_DIVIDER) &amp;&amp; \</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="preprocessor">                             ((DIV) &lt;= TIMER_MAX_DIVIDER))</span></div>
+</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span></div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span> </div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="agroup__timer0__registers_html_ga217cd854efe3ad2e635fc9852f9e5de3"><div class="ttname"><a href="group__timer0__registers.html#ga217cd854efe3ad2e635fc9852f9e5de3">ptr_timg_t0loadlo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0loadlo</div><div class="ttdoc">Parte baja del valor de recarga.</div><div class="ttdef"><b>Definición</b> <a href="#l00043">timer_config_2026.h:43</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_ga25d45e40dbbd30ff9f963b4f9cb2fb5b"><div class="ttname"><a href="group__timer0__registers.html#ga25d45e40dbbd30ff9f963b4f9cb2fb5b">ptr_timg_t0alarmhi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0alarmhi</div><div class="ttdoc">Parte alta de la alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00042">timer_config_2026.h:42</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_ga3af4b8f07f04fb786e538776d99775a1"><div class="ttname"><a href="group__timer0__registers.html#ga3af4b8f07f04fb786e538776d99775a1">ptr_timg_t0alarmlo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0alarmlo</div><div class="ttdoc">Parte baja de la alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00041">timer_config_2026.h:41</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_ga558db4c2eb1152abc9584021e92f4e00"><div class="ttname"><a href="group__timer0__registers.html#ga558db4c2eb1152abc9584021e92f4e00">ptr_timg_t0hi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0hi</div><div class="ttdoc">Parte alta del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00039">timer_config_2026.h:39</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_ga99ec519cd97e4181e25f2771da34f6cf"><div class="ttname"><a href="group__timer0__registers.html#ga99ec519cd97e4181e25f2771da34f6cf">ptr_timg_t0lo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0lo</div><div class="ttdoc">Parte baja del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00038">timer_config_2026.h:38</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_gab062f14a1ae4c186679af259481e27d4"><div class="ttname"><a href="group__timer0__registers.html#gab062f14a1ae4c186679af259481e27d4">ptr_timg_t0config</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0config</div><div class="ttdoc">Registro de configuracion.</div><div class="ttdef"><b>Definición</b> <a href="#l00037">timer_config_2026.h:37</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_gad117074c38a54816a26e59c2f50f87cc"><div class="ttname"><a href="group__timer0__registers.html#gad117074c38a54816a26e59c2f50f87cc">ptr_timg_t0loadhi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0loadhi</div><div class="ttdoc">Parte alta del valor de recarga.</div><div class="ttdef"><b>Definición</b> <a href="#l00044">timer_config_2026.h:44</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_gad756b947f0a98681d18e5456239f8616"><div class="ttname"><a href="group__timer0__registers.html#gad756b947f0a98681d18e5456239f8616">ptr_timg_t0update</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0update</div><div class="ttdoc">Actualizacion del valor de lectura.</div><div class="ttdef"><b>Definición</b> <a href="#l00040">timer_config_2026.h:40</a></div></div>
+<div class="ttc" id="agroup__timer0__registers_html_gaf6fea0eedc22f95ce277ec9d823b0e64"><div class="ttname"><a href="group__timer0__registers.html#gaf6fea0eedc22f95ce277ec9d823b0e64">ptr_timg_t0load</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t0load</div><div class="ttdoc">Aplica el valor de recarga al contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00045">timer_config_2026.h:45</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_ga136096b449dcfa821e7daa26b6cc85d2"><div class="ttname"><a href="group__timer1__registers.html#ga136096b449dcfa821e7daa26b6cc85d2">ptr_timg_t1alarmlo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1alarmlo</div><div class="ttdoc">Parte baja de la alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00066">timer_config_2026.h:66</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_ga371f0573ccede89ff72ef0bf8b8aa0a5"><div class="ttname"><a href="group__timer1__registers.html#ga371f0573ccede89ff72ef0bf8b8aa0a5">ptr_timg_t1loadlo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1loadlo</div><div class="ttdoc">Parte baja del valor de recarga.</div><div class="ttdef"><b>Definición</b> <a href="#l00068">timer_config_2026.h:68</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_ga57e6e756cb48bd5e7fc74e0bf18b3c4e"><div class="ttname"><a href="group__timer1__registers.html#ga57e6e756cb48bd5e7fc74e0bf18b3c4e">ptr_timg_t1update</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1update</div><div class="ttdoc">Actualizacion del valor de lectura.</div><div class="ttdef"><b>Definición</b> <a href="#l00065">timer_config_2026.h:65</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_ga5e5fd81704d6098aa1f96e140790ea20"><div class="ttname"><a href="group__timer1__registers.html#ga5e5fd81704d6098aa1f96e140790ea20">ptr_timg_t1alarmhi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1alarmhi</div><div class="ttdoc">Parte alta de la alarma.</div><div class="ttdef"><b>Definición</b> <a href="#l00067">timer_config_2026.h:67</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_ga8eafafd5e13d25180096fefcf0f982cb"><div class="ttname"><a href="group__timer1__registers.html#ga8eafafd5e13d25180096fefcf0f982cb">ptr_timg_t1hi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1hi</div><div class="ttdoc">Parte alta del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00064">timer_config_2026.h:64</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_gab0452aeff92e13269c67e872db7f3917"><div class="ttname"><a href="group__timer1__registers.html#gab0452aeff92e13269c67e872db7f3917">ptr_timg_t1load</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1load</div><div class="ttdoc">Aplica el valor de recarga al contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00070">timer_config_2026.h:70</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_gab3aaca4668839fc73c55f198ca317645"><div class="ttname"><a href="group__timer1__registers.html#gab3aaca4668839fc73c55f198ca317645">ptr_timg_t1lo</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1lo</div><div class="ttdoc">Parte baja del contador.</div><div class="ttdef"><b>Definición</b> <a href="#l00063">timer_config_2026.h:63</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_gaf54b9ba58dead58b05a355f646c142c3"><div class="ttname"><a href="group__timer1__registers.html#gaf54b9ba58dead58b05a355f646c142c3">ptr_timg_t1loadhi</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1loadhi</div><div class="ttdoc">Parte alta del valor de recarga.</div><div class="ttdef"><b>Definición</b> <a href="#l00069">timer_config_2026.h:69</a></div></div>
+<div class="ttc" id="agroup__timer1__registers_html_gaf8c52225d439879476c0467ac93b8709"><div class="ttname"><a href="group__timer1__registers.html#gaf8c52225d439879476c0467ac93b8709">ptr_timg_t1config</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_t1config</div><div class="ttdoc">Registro de configuracion.</div><div class="ttdef"><b>Definición</b> <a href="#l00062">timer_config_2026.h:62</a></div></div>
+<div class="ttc" id="agroup__timer__interrupt__registers_html_ga06978d1053356593a1b36a04d18ad5ab"><div class="ttname"><a href="group__timer__interrupt__registers.html#ga06978d1053356593a1b36a04d18ad5ab">ptr_timg_int_raw</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_int_raw</div><div class="ttdoc">Estado de interrupciones sin enmascarar.</div><div class="ttdef"><b>Definición</b> <a href="#l00088">timer_config_2026.h:88</a></div></div>
+<div class="ttc" id="agroup__timer__interrupt__registers_html_ga9b122494549acbfb2df8c374a60a6a46"><div class="ttname"><a href="group__timer__interrupt__registers.html#ga9b122494549acbfb2df8c374a60a6a46">ptr_timg_int_st</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_int_st</div><div class="ttdoc">Estado de interrupciones enmascaradas.</div><div class="ttdef"><b>Definición</b> <a href="#l00089">timer_config_2026.h:89</a></div></div>
+<div class="ttc" id="agroup__timer__interrupt__registers_html_gab58b54bd29e8fbb0fdcb52eac2df336d"><div class="ttname"><a href="group__timer__interrupt__registers.html#gab58b54bd29e8fbb0fdcb52eac2df336d">ptr_timg_int_clr</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_int_clr</div><div class="ttdoc">Limpieza de interrupciones pendientes.</div><div class="ttdef"><b>Definición</b> <a href="#l00090">timer_config_2026.h:90</a></div></div>
+<div class="ttc" id="agroup__timer__interrupt__registers_html_gaf2faedadf590eae7df7279428282392b"><div class="ttname"><a href="group__timer__interrupt__registers.html#gaf2faedadf590eae7df7279428282392b">ptr_timg_int_ena</a></div><div class="ttdeci">static volatile uint32_t *const ptr_timg_int_ena</div><div class="ttdoc">Habilitacion de interrupciones.</div><div class="ttdef"><b>Definición</b> <a href="#l00087">timer_config_2026.h:87</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_409f97388efe006bc3438b95e9edef48.html">components</a></li><li class="navelem"><a href="dir_612cb86f3b2f4f4856855633b766d1f0.html">timer_2026</a></li><li class="navelem"><a href="dir_b04a3b707c71c12c719300af41643e15.html">include</a></li><li class="navelem"><a href="timer__config__2026_8h.html">timer_config_2026.h</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

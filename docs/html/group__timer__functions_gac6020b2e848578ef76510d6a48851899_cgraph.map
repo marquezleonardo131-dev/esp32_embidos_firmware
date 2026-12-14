@@ -1,0 +1,11 @@
+<map id="timer_init" name="timer_init">
+<area shape="rect" id="Node000001" title="Inicializa y configura el temporizador." alt="" coords="5,55,80,81"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="19,54,16,46,19,37,28,30,43,28,58,31,68,39,63,40,56,36,42,33,30,35,23,40,21,46,25,54"/>
+<area shape="rect" id="Node000002" href="$group__timer__functions.html#ga6e38a1b66d02468ec15fe5ef7aa51b41" title="Reinicia el valor del contador a cero." alt="" coords="128,29,214,56"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="80,58,115,54,109,55,81,63"/>
+<area shape="rect" id="Node000003" href="$group__timer__private.html#gadb6725d4ad581e81a437e3f33bc3e45d" title="Verifica si el temporizador seleccionado es valido." alt="" coords="262,55,346,81"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="80,65,247,65,246,71,80,71"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="148,28,144,21,147,11,156,5,171,3,187,5,196,14,191,14,185,10,171,8,158,10,151,14,149,20,153,30"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="215,48,249,57,244,57,214,54"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="281,53,277,46,279,37,289,30,304,28,321,31,330,40,325,39,319,36,304,33,291,35,284,40,282,46,285,55"/>
+</map>

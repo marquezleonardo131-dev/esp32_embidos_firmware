@@ -1,0 +1,29 @@
+<map id="valid_timer" name="valid_timer">
+<area shape="rect" id="Node000001" title="Verifica si el temporizador seleccionado es valido." alt="" coords="308,267,392,293"/>
+<area shape="poly" id="edge18_Node000001_Node000001" title=" " alt="" coords="375,252,367,248,350,245,334,247,326,252,324,257,328,267,323,266,318,258,322,248,333,242,350,240,369,243,380,251"/>
+<area shape="rect" id="Node000002" href="$group__timer__functions.html#gac01c59b0e5e4fabd02e018fe2647647f" title="Consulta el estado de la alarma." alt="" coords="128,29,260,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="342,250,332,211,316,163,292,113,258,70,244,59,243,54,262,66,296,110,321,161,337,210,347,252"/>
+<area shape="rect" id="Node000003" href="$group__timer__functions.html#gac7ab3301044f26ee177fd9ccf7e5b4cf" title="Limpia el evento pendiente y rearma la alarma." alt="" coords="132,104,256,131"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="333,253,303,203,282,176,258,151,232,134,231,129,262,147,286,172,307,200,338,253"/>
+<area shape="rect" id="Node000004" href="$group__timer__functions.html#gac6020b2e848578ef76510d6a48851899" title="Inicializa y configura el temporizador." alt="" coords="5,229,80,256"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="329,254,299,223,280,207,259,196,224,184,195,182,165,186,129,196,92,211,63,230,59,227,90,207,127,191,164,181,195,177,225,179,261,191,283,203,303,219,334,254"/>
+<area shape="rect" id="Node000005" href="$group__timer__functions.html#ga8829f0ee64f37b4e13058bf4d3c1ccba" title="Obtiene el valor actual del contador." alt="" coords="153,229,235,256"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="290,267,236,255,235,250,295,265"/>
+<area shape="rect" id="Node000006" href="$group__timer__functions.html#ga6e38a1b66d02468ec15fe5ef7aa51b41" title="Reinicia el valor del contador a cero." alt="" coords="151,304,237,331"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="291,295,239,309,236,305,295,292"/>
+<area shape="rect" id="Node000007" href="$group__timer__functions.html#ga6018d16a6b7e70fe633b546dec9b9a57" title="Configura y habilita una alarma." alt="" coords="137,379,251,405"/>
+<area shape="poly" id="edge12_Node000001_Node000007" title=" " alt="" coords="316,304,216,380,213,376,320,301"/>
+<area shape="rect" id="Node000008" href="$group__timer__functions.html#ga0fcdb3ad9428b5ac7130154f7387cc5b" title="Inicia el contador del temporizador." alt="" coords="152,453,236,480"/>
+<area shape="poly" id="edge14_Node000001_Node000008" title=" " alt="" coords="337,306,306,362,262,419,219,455,216,451,258,415,301,359,333,309"/>
+<area shape="rect" id="Node000009" href="$group__timer__functions.html#ga052c969afc29646ff1b99724bbf2c3f4" title="Detiene el contador del temporizador." alt="" coords="153,528,235,555"/>
+<area shape="poly" id="edge16_Node000001_Node000009" title=" " alt="" coords="344,306,316,396,292,446,262,494,242,514,220,530,218,525,239,510,258,490,288,444,311,394,340,310"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="218,15,210,10,194,8,178,10,170,14,168,20,172,29,167,29,163,21,166,11,177,5,194,3,212,5,223,13"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="218,90,210,85,194,83,178,85,170,89,168,95,172,103,167,104,163,95,166,86,177,80,194,77,212,80,223,88"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="67,215,59,210,42,208,27,210,19,214,17,220,21,228,16,229,12,221,15,211,25,205,43,203,61,205,72,213"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="218,215,210,210,194,208,178,210,170,214,168,220,172,229,167,229,163,221,166,211,177,205,194,203,212,205,223,213"/>
+<area shape="poly" id="edge10_Node000006_Node000004" title=" " alt="" coords="149,298,72,259,71,254,154,295"/>
+<area shape="poly" id="edge11_Node000006_Node000006" title=" " alt="" coords="218,289,210,285,194,283,178,285,170,289,168,295,172,304,167,303,163,295,166,286,177,280,194,277,212,280,223,288"/>
+<area shape="poly" id="edge13_Node000007_Node000007" title=" " alt="" coords="218,364,210,360,194,357,178,359,170,364,168,369,172,378,167,378,163,370,166,360,177,354,194,352,212,355,223,363"/>
+<area shape="poly" id="edge15_Node000008_Node000008" title=" " alt="" coords="218,438,210,434,194,432,178,434,170,438,168,444,172,453,167,452,163,445,166,435,177,429,194,427,212,429,223,438"/>
+<area shape="poly" id="edge17_Node000009_Node000009" title=" " alt="" coords="218,512,210,509,194,507,178,509,170,513,168,519,172,529,167,526,163,519,166,510,177,504,194,501,212,504,223,513"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="bsp_timer_init" name="bsp_timer_init">
+<area shape="rect" id="Node000001" title="Inicializa un temporizador." alt="" coords="296,29,398,56"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="372,14,364,10,347,8,331,10,322,15,320,20,324,30,320,28,315,21,318,11,329,5,347,3,366,5,378,15"/>
+<area shape="rect" id="Node000002" href="$bsp__timer_8c.html#ab1a626868b5f8d5c92548998d8f489db" title="Inicializa el temporizador de la tarjeta." alt="" coords="131,29,248,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="278,43,248,45,248,40,283,43"/>
+<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="212,14,205,10,189,8,175,10,167,14,165,20,169,30,164,28,159,21,163,11,173,5,189,3,207,5,218,15"/>
+<area shape="rect" id="Node000003" href="$main_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70" title="Inicializa los recursos y ejecuta la aplicacion." alt="" coords="5,29,83,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="113,43,83,45,83,40,118,42"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="67,14,60,10,44,8,29,10,21,14,19,20,24,29,18,29,14,21,17,11,27,5,44,3,62,5,72,14"/>
+</map>
