@@ -169,7 +169,9 @@ esp_err_t bsp_gpio_write(
 /**
  * @brief Lee el nivel logico de un GPIO.
  * @param num Numero del GPIO.
- * @return Nivel logico del pin.
+ * @param[out] state Puntero donde se almacena
+ *                   el nivel logico del pin.
+ * @return Estado de la operacion.
  */
 esp_err_t bsp_gpio_read(uint8_t num, bool *state);
 

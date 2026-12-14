@@ -636,11 +636,12 @@ Gráfico de llamadas a esta función:</div>
 <p>Lee el nivel logico de un GPIO. </p>
 <dl class="params"><dt>Parámetros</dt><dd>
   <table class="params">
-    <tr><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">num</td><td>Numero del GPIO. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">state</td><td>Puntero donde se almacena el nivel logico del pin. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Devuelve</dt><dd>Nivel logico del pin. </dd></dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Estado de la operacion. </dd></dl>
 
 <p class="definition">Definición en la línea <a class="el" href="bsp_8c_source.html#l00106">106</a> del archivo <a class="el" href="bsp_8c_source.html">bsp.c</a>.</p>
 
