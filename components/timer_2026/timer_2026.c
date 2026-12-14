@@ -318,56 +318,6 @@ esp_err_t timer_set_alarm(
 }
 
 
-/* ================= CONFIGURACION DE ALARMA ================= */
-
-/** @copydoc timer_set_alarm */
-esp_err_t timer_set_alarm(
-    timer_num_e_t num,
-    uint64_t value)
-{
-    if (valid_timer(num) != ESP_OK) {
-        return ESP_ERR_INVALID_ARG;
-    }
-
-    // Separar valor de 64 bits
-    uint32_t low  = (uint32_t)value;
-    uint32_t high = (uint32_t)(value >> 32);
-
-    if (num == TIMER_0) {
-
-        // Deshabilitar alarma
-        *ptr_timg_t0config &= ~TIMER_ALARM_EN;
-
-        // Configurar valor de alarma
-        *ptr_timg_t0alarmlo = low;
-        *ptr_timg_t0alarmhi = high;
-
-        // Limpiar evento pendiente
-        *ptr_timg_int_clr = TIMER0_INT;
-
-        // Habilitar alarma
-        *ptr_timg_t0config |= TIMER_ALARM_EN;
-
-    } else {
-
-        // Deshabilitar alarma
-        *ptr_timg_t1config &= ~TIMER_ALARM_EN;
-
-        // Configurar valor de alarma
-        *ptr_timg_t1alarmlo = low;
-        *ptr_timg_t1alarmhi = high;
-
-        // Limpiar evento pendiente
-        *ptr_timg_int_clr = TIMER1_INT;
-
-        // Habilitar alarma
-        *ptr_timg_t1config |= TIMER_ALARM_EN;
-    }
-
-    return ESP_OK;
-}
-
-
 /* ================= CONSULTA DE ALARMA ================= */
 
 /** @copydoc timer_alarm_status */
